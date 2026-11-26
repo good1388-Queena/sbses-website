@@ -65,6 +65,180 @@ window.SBSES_KNOWLEDGE = {
 
   articles: [
     /*
+     * DRAFT written 2026-11-24 by the scheduled intake review. Image from the Drive intake folder
+     * (2026-11-24_sst-jadual-b-5-6-7.jpg, made with Grok). Every point was read in the RMCD guide PDF
+     * (dated 20 November 2026) and on the MySST home and Specific Guides pages on 2026-11-24. The
+     * gazette P.U.(A) 303/2026 itself was not opened; its dates come from paragraph 1.2 of the guide.
+     * Not approved yet: the Owner must say "publish".
+     */
+    {
+      slug: "sst-schedule-b-items-5-6-7-raw-materials-exemption",
+      topic: "sst",
+      status: "published",
+      published: "2026-11-26",
+      reviewed: "2026-11-26",
+      image: {
+        src: "assets/img/knowledge/sst-schedule-b-5-6-7-guide.jpg", width: 1080, height: 1440,
+        alt: {
+          en: "Infographic: RMCD guide dated 20 November 2026 on the sales tax exemption for raw materials used by animal feed, fertiliser and pesticide manufacturers under Items 5, 6 and 7, Schedule B.",
+          zh: "图解：关税局 2026 年 11 月 20 日指南，附表 B 第 5、6、7 项动物饲料、肥料、农药制造商原料销售税豁免。"
+        }
+      },
+      title: {
+        en: "Animal feed, fertiliser and pesticide manufacturers: sales tax exemption on raw materials (Schedule B, Items 5, 6 and 7)",
+        zh: "饲料、肥料、农药制造商：原料销售税豁免（附表 B 第 5、6、7 项）"
+      },
+      summary: {
+        en: "In force since 1 September 2026. The Customs Department issued its guide on 20 November 2026: who qualifies, the certificate, and the reports to keep.",
+        zh: "2026 年 9 月 1 日起生效。关税局于 2026 年 11 月 20 日发布指南：谁适用、豁免证书怎么用、要准备哪些报告。"
+      },
+      body: {
+        en: [
+          "The Royal Malaysian Customs Department (RMCD) has issued a guide on the sales tax exemption under Items 5, 6 and 7, Schedule B of the Sales Tax (Persons Exempted from Payment of Tax) Order 2018. The guide is dated 20 November 2026, and MySST lists it under 23 November 2026.",
+          "According to the guide, the three items were added by the Sales Tax (Persons Exempted from Payment of Tax) (Amendment) (No. 2) Order 2026 [P.U.(A) 303/2026], gazetted on 28 August 2026 and in force from 1 September 2026.",
+          { h: "Who this is for" },
+          "Manufacturers of animal feed (Item 5), fertiliser (Item 6) or pesticide (Item 7), approved by the Director General of Customs. The exemption covers raw materials approved by the Minister of Finance and used solely to make those products. The raw materials may be imported, purchased from a registered manufacturer, or transported from a licensed warehouse (section 65, Customs Act 1967), a licensed manufacturing warehouse (section 65A) or a free zone.",
+          "The guide lists 19 raw materials for animal feed, 10 for fertiliser and 10 for pesticide, each with a tariff code. If the description or tariff code does not match the list, the manufacturer is not eligible, and RMCD does not accept requests to add materials to the list.",
+          "Businesses that do not manufacture these products are not affected.",
+          { h: "The exemption certificate" },
+          { list: [
+            "From 1 September 2026, applications are made through the MySST portal.",
+            "At the date of application, the manufacturer must hold a valid Manufacturing Licence (ML) or a confirmation letter of exemption from manufacturing licence issued by MIDA.",
+            "A valid certificate must be generated before the import, transport or purchase. The exemption cannot be used before the certificate takes effect.",
+            "The certificate is valid for one year from its effective date. After it expires, a new application is needed.",
+            "The exemption covers only the goods and quantities in the certificate. Goods or quantities can be added through MySST while the certificate is valid.",
+            "The certificate number must be stated on the import declaration and on invoices for goods bought from registered manufacturers.",
+            "The certificate cannot be used by an appointed third party, at another premises or by another entity."
+          ] },
+          { h: "Records and reports" },
+          { list: [
+            "Keep records of goods imported, transported or purchased with the exemption, available for inspection at any time.",
+            "Prepare a CJ(P) Jadual B-01 report every three months from the certificate's effective date. It is signed by an authorised company officer and kept on file, and produced when a senior sales tax officer or audit officer asks for it.",
+            "Exempted goods must not be disposed of, sold or transferred without written approval from the controlling Customs station."
+          ] },
+          { h: "If a condition is not met" },
+          "The guide states that if a condition is not complied with, the exempted sales tax becomes due and payable on the date of non-compliance. It may be declared and paid using Form SST-ADM, and payment does not stop RMCD from taking legal action. The guide does not state a penalty amount.",
+          "Fire, natural disaster, theft or loss involving the goods must be reported in writing to the controlling Customs division within 14 days, with a fire department, police or insurer's report. A winding-up, the appointment of a liquidator or receiver, or a civil claim, bankruptcy or business closure must also be notified in writing within 14 days.",
+          "This is a summary of a Customs guide, written in Malay. Manufacturers should read the guide itself and confirm details with their controlling Customs division."
+        ],
+        zh: [
+          "皇家马来西亚关税局（JKDM）发布了《2018 年销售税（获豁免缴税人士）令》附表 B 第 5、6、7 项的销售税豁免指南。指南日期是 2026 年 11 月 20 日，MySST 公告列表的日期是 2026 年 11 月 23 日。",
+          "据指南所述，这三项由《2026 年销售税（获豁免缴税人士）（修订）（第 2 号）令》[P.U.(A) 303/2026] 加入，2026 年 8 月 28 日宪报，2026 年 9 月 1 日起生效。",
+          { h: "适用对象" },
+          "经关税总监批准、制造动物饲料（第 5 项）、肥料（第 6 项）或农药（第 7 项）的制造商。豁免的是财政部批准、并且只用于制造上述产品的原料。原料可以是进口、向注册制造商采购，或从持照货仓（1967 年关税法第 65 条）、持照制造货仓（第 65A 条）或自由区运出。",
+          "指南列出动物饲料原料 19 项、肥料原料 10 项、农药原料 10 项，都附有税号。货品名称或税号与清单不符的，不能申请；清单以外的原料，也不能向关税局申请加入。",
+          "不从事这三类制造的企业不受影响。",
+          { h: "豁免证书" },
+          { list: [
+            "2026 年 9 月 1 日起，通过 MySST 平台申请。",
+            "申请当天须持有有效的制造执照（ML），或 MIDA 发出的制造执照豁免确认信。",
+            "进口、运输或采购之前，须已生成有效证书。证书生效之前不能使用豁免。",
+            "证书有效期为生效日起一年，过期后须重新申请。",
+            "豁免只限证书列明的货品和数量；证书有效期内，可以在 MySST 追加货品或数量。",
+            "证书号码须写在进口申报表，以及向注册制造商采购的发票上。",
+            "不可委托他人用自己的证书进口或采购，也不能给其他处所或其他实体使用。"
+          ] },
+          { h: "记录与报告" },
+          { list: [
+            "保存用豁免进口、运输或采购的货品记录，随时供检查。",
+            "从证书生效日起，每三个月准备一份 CJ(P) Jadual B-01 报告，由公司获授权人员签署后存档；销售税高级官员或审计官员要求时提交。",
+            "豁免货品未经负责管辖的关税站书面批准，不可处置、出售或转让。"
+          ] },
+          { h: "不符合条件时" },
+          "指南写明，不遵守任何一项条件，被豁免的销售税在不遵守当天即到期应缴，可用 SST-ADM 表格申报缴付；缴付后关税局仍可依法采取行动。指南没有写明罚款金额。",
+          "涉及豁免货品的火灾、天灾、失窃或遗失，须在 14 天内书面通知负责管辖的关税部门，并附消防局、警方或保险公司的报告。公司清盘、委任清盘人或接管人，或涉及民事诉讼、破产、停业等，也须在 14 天内书面通知。",
+          "本文只是关税局指南的摘要，指南原文是马来文。制造商应阅读指南原文，并向负责管辖的关税部门确认细节。"
+        ]
+      },
+      sources: [
+        { label: { en: "RMCD: Sales Tax Exemption Guide under Items 5, 6 and 7, Schedule B, 20 November 2026 (PDF, in Malay)", zh: "关税局：附表 B 第 5、6、7 项销售税豁免指南，2026 年 11 月 20 日（PDF，马来文）" }, url: "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/Specific%20Guides/MS/PANDUAN%20JADUAL%20B-5%2C6%2C7%20PCJ%20P%202018.pdf" },
+        { label: { en: "MySST: Specific Guides (download link for the guide)", zh: "MySST：Specific Guides 专项指南列表（指南下载链接）" }, url: "https://mysst.customs.gov.my/ms/specific-guides/" },
+        { label: { en: "MySST home page: Latest Announcements (listed 23/11/2026)", zh: "MySST 首页：最新公告（列表日期 2026 年 11 月 23 日）" }, url: "https://mysst.customs.gov.my/" }
+      ]
+    },
+    /*
+     * DRAFT written 2026-11-19 by the scheduled intake review. Image from the Drive intake folder
+     * (2026-11-18_sst-58a.jpg, made with Grok). Every point was read in the two RMCD PDFs and the
+     * MySST Specific Guides page on 2026-11-19. Not approved yet: the Owner must say "publish".
+     */
+    {
+      slug: "sst-58a-bunkering-sales-tax-exemption-guide",
+      topic: "sst",
+      status: "published",
+      published: "2026-11-26",
+      reviewed: "2026-11-19",
+      image: {
+        src: "assets/img/knowledge/sst-58a-bunkering-guide.jpg", width: 1080, height: 1440,
+        alt: {
+          en: "Infographic: RMCD guide Version 2.0 on the sales tax exemption for marine bunkering under Item 58A, Schedule A, dated 6 November 2026.",
+          zh: "图解：关税局附表 A 第 58A 项船用燃油供应销售税豁免指南第 2.0 版，指南日期 2026 年 11 月 6 日。"
+        }
+      },
+      title: {
+        en: "Marine bunkering: updated sales tax exemption guide (Item 58A, Version 2.0)",
+        zh: "船用燃油供应：销售税豁免指南更新（第 58A 项，第 2.0 版）"
+      },
+      summary: {
+        en: "The Customs Department’s guide for approved bunkering operators is now Version 2.0, dated 6 November 2026. What changed from the 2021 version.",
+        zh: "关税局给获批船舶加油业者的指南已更新为第 2.0 版，日期是 2026 年 11 月 6 日。整理它和 2021 年版本的差别。"
+      },
+      body: {
+        en: [
+          "The Royal Malaysian Customs Department (RMCD) has issued Version 2.0 of its guide on the sales tax exemption under Item 58A, Schedule A of the Sales Tax (Persons Exempted from Payment of Tax) Order 2018. The guide is dated 6 November 2026, and MySST lists the same publication date. The earlier version is dated 17 August 2021. The points below come from comparing the two guides.",
+          { h: "Who this is for" },
+          "Item 58A applies only to persons approved to carry out bunkering services under the Petroleum Development Act 1974. Businesses that do not supply bunker fuel to vessels are not affected by this update.",
+          "The guide states that exemption applications are still made manually, until applications through the MySST system are introduced. The documents are submitted to the controlling Customs station, which is determined by the postcode of the business premises.",
+          { h: "What changed" },
+          { list: [
+            "Goods: B24 very low sulphur fuel oil (subheading 2710.20.00 00) has been added. In the list of subheadings for diesel fuel, liquefied natural gas, lubricating oil and greases, 2710.19.4300 no longer appears, and 2710.19.4500 and 2710.19.4600 have been added.",
+            "Application documents: besides the application form and the PDA 2 permission, applicants now submit the KPDN retail licence for scheduled controlled goods (CSA) and a purchase order or pro forma invoice from the supplier. The Customs approval letter for vessel supply activities, required by the 2021 version, is no longer in the list.",
+            "Notice before bunkering: the operator must notify the Customs division where the fuel will be obtained, by email or letter, before carrying out bunkering.",
+            "Reporting: the 2021 version required a monthly CJ(P) Jadual A-58A report, sent on or before the 10th of the following month. Version 2.0 requires the report to be completed for each bunkering service and kept as a record, and submitted to the controlling Customs station for inspection when a senior sales tax officer asks for it."
+          ] },
+          { h: "Eligible vessels" },
+          { list: [
+            "Vessels sailing from a port in Malaysia to a port abroad.",
+            "Foreign vessels on international voyages.",
+            "International fishing boats.",
+            "Passenger ferries, cruise ships and tourist boats that call at foreign ports."
+          ] },
+          "Other vessels do not qualify under Item 58A. One of the exemption conditions is that the goods must be shown to have been delivered directly to the vessel concerned.",
+          { h: "If a condition is not met" },
+          "The guide states that if the approved person does not comply with any condition, the sales tax becomes due and payable on the date the condition was not complied with. The guide does not state a penalty amount.",
+          "This is a summary of a Customs guide, written in Malay. Operators should read the guide itself and confirm details with their controlling Customs station."
+        ],
+        zh: [
+          "皇家马来西亚关税局（JKDM）已发布《2018 年销售税（获豁免缴税人士）令》附表 A 第 58A 项销售税豁免指南的第 2.0 版。指南日期是 2026 年 11 月 6 日，MySST 上列出的发布日期相同。上一版的日期是 2021 年 8 月 17 日。以下重点是对照新旧两版整理的。",
+          { h: "适用对象" },
+          "第 58A 项只适用于依《1974 年石油发展法》获批经营船舶加油（bunkering）服务的人士。不向船只供应燃油的企业，不受这次更新影响。",
+          "指南说明，在 MySST 系统开放申请之前，豁免申请仍以人工办理。文件交到负责管辖的关税站，由营业地址的邮区编号决定是哪一个站。",
+          { h: "这次改了什么" },
+          { list: [
+            "豁免货品：新增 B24 极低硫燃料油（税号 2710.20.00 00）。柴油、液化天然气、润滑油和润滑脂的税号清单里，2710.19.4300 已不在其中，新增了 2710.19.4500 和 2710.19.4600。",
+            "申请文件：除了申请表格和 PDA 2 准证，现在还要提交 KPDN 的管制货品零售执照（CSA），以及供应商的订单或形式发票。2021 年版要求的关税局船舶供应活动批准信，已不在清单内。",
+            "作业前通知：开始加油作业之前，须用电邮或信函通知取得燃油所在地的关税部门。",
+            "报告：2021 年版要求每月准备一份 CJ(P) Jadual A-58A 报告，在下一个月的 10 日或之前提交。第 2.0 版改为每一次加油服务都要填写报告并存档；销售税高级官员要求时，再交到负责管辖的关税站检查。"
+          ] },
+          { h: "可享豁免的船只" },
+          { list: [
+            "从马来西亚港口驶往国外港口的船只。",
+            "国际航行中的外国船只。",
+            "国际渔船。",
+            "会停靠国外港口的客运渡轮、游轮和观光船。"
+          ] },
+          "其他船只不符合第 58A 项的资格。豁免条件之一，是必须证明货品直接送到有关船只。",
+          { h: "不符合条件时" },
+          "指南写明，获批人士不遵守任何一项条件，销售税在不遵守条件的当天即到期应缴。指南没有写明罚款金额。",
+          "本文只是关税局指南的摘要，指南原文是马来文。业者应阅读指南原文，并向负责管辖的关税站确认细节。"
+        ]
+      },
+      sources: [
+        { label: { en: "RMCD: Sales Tax Exemption Guide under Item 58A, Schedule A, Version 2.0, 6 November 2026 (PDF, in Malay)", zh: "关税局：附表 A 第 58A 项销售税豁免指南，第 2.0 版，2026 年 11 月 6 日（PDF，马来文）" }, url: "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/Specific%20Guides/MS/Panduan%20Pengecualian%20Cukai%20Jualan%20Butiran%2058A%20Jadual%20A.pdf" },
+        { label: { en: "RMCD: earlier guide under Item 58A, 17 August 2021 (PDF, in Malay)", zh: "关税局：第 58A 项指南旧版，2021 年 8 月 17 日（PDF，马来文）" }, url: "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/Specific%20Guides/MS/Panduan%20Butiran%2058A%20Jadual%20A.pdf" },
+        { label: { en: "MySST: Specific Guides (lists both versions and their publication dates)", zh: "MySST：Specific Guides 专项指南列表（列出新旧两版和发布日期）" }, url: "https://mysst.customs.gov.my/specific-guides/" }
+      ]
+    },
+    /*
      * Infographic articles added 2026-11-13. Images supplied by the Owner (made with Grok),
      * checked against the sources listed. Approved for publication by the Owner on 2026-11-13.
      * `image` is optional: { src, width, height, alt: { en, zh } }.
