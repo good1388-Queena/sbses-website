@@ -123,6 +123,7 @@
     var back = el("a", { "class": "kc-back", href: PAGE }, "← " + words.backLabel);
 
     if (!article) {
+      site.noIndex(); // an address with no article behind it is not a page for search engines
       if (intro) intro.textContent = words.missing;
       root.appendChild(back);
       return;

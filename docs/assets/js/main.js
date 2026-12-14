@@ -145,6 +145,41 @@
     }
   }
 
+  /* ---------- addresses for search engines ---------- */
+
+  // Each language and each Knowledge Centre article is a page of its own for Google. The
+  // canonical address keeps only what changes the content (?a= article, ?lang=zh), always in
+  // that order, so it matches sitemap.xml (written by tools/make-upload.ps1).
+  var SITE_URL = "https://sbses.my/";
+
+  function canonicalUrl(code) {
+    var article = /[?&]a=([a-z0-9-]+)/.exec(window.location.search);
+    var parts = [];
+    if (page === "knowledge" && article) parts.push("a=" + article[1]);
+    if (code !== "en") parts.push("lang=" + code);
+    return SITE_URL + (onHome ? "" : page + ".html") + (parts.length ? "?" + parts.join("&") : "");
+  }
+
+  function noIndex() {
+    each('link[rel="canonical"], link[rel="alternate"][hreflang]', function (node) {
+      node.parentNode.removeChild(node);
+    });
+    if (!document.querySelector('meta[name="robots"]')) {
+      document.head.appendChild(el("meta", { name: "robots", content: "noindex" }));
+    }
+  }
+
+  if (/[?&]preview=1\b/.test(window.location.search)) {
+    noIndex(); // draft preview: never for search engines
+  } else if ((onHome || page === "knowledge") && !document.querySelector('meta[name="robots"]')) {
+    // (the 404 page carries its own noindex and gets no canonical address)
+    document.head.appendChild(el("link", { rel: "canonical", href: canonicalUrl(lang) }));
+    LANGS.forEach(function (option) {
+      document.head.appendChild(el("link", { rel: "alternate", hreflang: option.htmlLang, href: canonicalUrl(option.code) }));
+    });
+    document.head.appendChild(el("link", { rel: "alternate", hreflang: "x-default", href: canonicalUrl("en") }));
+  }
+
   function langUrl(code) {
     var query = window.location.search.replace(/^\?/, "").split("&").filter(function (part) {
       return part && part.indexOf("lang=") !== 0;
@@ -434,5 +469,5 @@
   }
 
   // Shared with knowledge.js.
-  window.SBSES = { content: content, lang: lang, el: el, isSet: isSet, page: page };
+  window.SBSES = { content: content, lang: lang, el: el, isSet: isSet, page: page, noIndex: noIndex };
 })();
