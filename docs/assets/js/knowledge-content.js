@@ -65,6 +65,626 @@ window.SBSES_KNOWLEDGE = {
 
   articles: [
     /*
+     * DRAFT written 2026-12-31 by the scheduled intake review. Image from the Drive intake folder
+     * (2026-12-31-revised/2026-12-31_lhdn-gphdn-4-2026-cp204-estimate.jpg, made with Grok). Every point was read
+     * on 2026-12-31 in HASiL GPHDN 4/2026 (PDF, Malay, paras 3.1-3.9, 5.1-5.3, 6.1-6.4) and on the HASiL
+     * announcement page. The Finance Act 2025 itself was not opened: sections 14 and 15 are quoted from the guideline.
+     * `published` is a placeholder: set it to the real date when the Owner says "publish".
+     */
+    {
+      slug: "cp204-instalment-changes-ya2027-ya2028",
+      topic: "income-tax",
+      status: "published",
+      published: "2026-12-31",
+      reviewed: "2026-12-31",
+      image: {
+        src: "assets/img/knowledge/cp204-instalment-changes-gphdn-4-2026.jpg", width: 1080, height: 1440,
+        alt: {
+          en: "Infographic: HASiL Operational Guideline 4/2026. For operating entities with a 12-month basis period, CP204 is paid in 12 instalments up to YA 2026, 11 instalments for YA 2027, and 12 instalments starting in month 1 from YA 2028.",
+          zh: "图解：HASiL 操作指南第 4/2026 号：基期 12 个月的营运中实体，CP204 截至 2026 课税年分 12 期，2027 课税年分 11 期，2028 课税年起分 12 期并从基期第 1 个月开始缴付。"
+        }
+      },
+      title: {
+        en: "CP204 instalments: what changes for YA 2027 and YA 2028 (HASiL Operational Guideline 4/2026)",
+        zh: "CP204 分期付款：2027 和 2028 课税年有什么改变（HASiL 操作指南第 4/2026 号）"
+      },
+      summary: {
+        en: "For companies, LLPs, trust bodies and co-operatives already in operation with a 12-month basis period: 11 instalments for YA 2027, and from YA 2028 payment starts in the first month of the basis period.",
+        zh: "营运中的公司、LLP、信托团体及合作社，基期 12 个月的：2027 课税年分 11 期缴付；2028 课税年起，从基期第 1 个月开始缴付。"
+      },
+      body: {
+        en: [
+          "HASiL announced Operational Guideline No. 4/2026 (GPHDN 4/2026) on 30 December 2026. The guideline is dated 28 December 2026 and explains estimates of tax payable under section 107C of the Income Tax Act 1967. It says the instalment changes come from sections 14 and 15 of the Finance Act 2025.",
+          { h: "Instalments for entities in operation (12-month basis period)" },
+          { list: [
+            "Up to YA 2026: 12 instalments, from month 2 of the basis period to month 1 of the next basis period.",
+            "YA 2027 only: 11 instalments, from month 2 to the last month of the basis period. The number of instalments is the number of months in the basis period minus one (para 3.6.6).",
+            "From YA 2028: 12 instalments, from month 1 to the last month of the basis period (para 3.6.5)."
+          ] },
+          "Each instalment is due by the 15th of the month (section 107C(12), para 3.6.4).",
+          { h: "HASiL's example: 31 December year-end, estimate of RM132,000 each year" },
+          { list: [
+            "YA 2026: RM11,000 a month, 15 February 2026 to 15 January 2027.",
+            "YA 2027: RM12,000 a month, 15 February 2027 to 15 December 2027.",
+            "YA 2028: RM11,000 a month, 15 January 2028 to 15 December 2028."
+          ] },
+          "In this example, the payment on 15 January 2027 is the last instalment for YA 2026. Other year-ends have different dates: for a 30 June year-end, the YA 2027 instalments run from 15 August 2026 to 15 June 2027. Paragraph 3.6.8 of the guideline has a table by closing month.",
+          { h: "New entities" },
+          "Entities that have just commenced operations pay from month 6 of the basis period (section 107C(6), para 3.6.3). The YA 2028 change does not apply to newly commenced entities whose basis period ends in YA 2028 (para 3.6.9).",
+          { h: "Submitting and revising" },
+          { list: [
+            "e-CP204: entities in operation, no later than 30 days before the basis period begins; new entities with a first basis period of at least six months, within three months of commencing operations.",
+            "The estimate must be at least 85% of the previous year's estimate, or of the revised estimate if there was one (section 107C(3)).",
+            "e-CP204A: revisions may be made in month 6, 9 and/or 11 of the basis period. They must be reasonable and based on current financial information (paras 3.7.2 and 3.7.4). HASiL may review a revision and ask for supporting documents.",
+            "Certain newly commenced resident companies with paid-up ordinary share capital of RM2.5 million or less are exempt from submitting an estimate for a limited period, subject to conditions (para 3.9)."
+          ] },
+          { h: "Late payment, under-estimation or no estimate" },
+          { list: [
+            "Late instalment: 10% increase on the unpaid instalment, without notice (section 107C(9)).",
+            "Actual tax exceeds the estimate and withholding tax paid by more than 30% of the actual tax: 10% on the part above 30% (section 107C(10)).",
+            "No estimate submitted, no CP205 issued, no prosecution under section 120(1)(f), and tax is payable: 10% of the tax payable (section 107C(10A)).",
+            "HASiL may remit all or part of an increase if there are reasonable grounds (section 107C(11))."
+          ] },
+          "This is a summary for general information. Please read the guideline for the conditions and examples that apply to each situation."
+        ],
+        zh: [
+          "HASiL 于 2026 年 12 月 30 日公告《操作指南第 4/2026 号》（GPHDN 4/2026）。指南日期是 2026 年 12 月 28 日，说明《1967 年所得税法令》第 107C 条的应缴税额预估。指南写明，分期付款的改变来自《2025 年财政法令》第 14 条和第 15 条。",
+          { h: "营运中实体的分期（基期 12 个月）" },
+          { list: [
+            "截至 2026 课税年：12 期，从基期第 2 个月到下一个基期的第 1 个月。",
+            "只限 2027 课税年：11 期，从基期第 2 个月到基期最后一个月。期数是基期月数减 1（第 3.6.6 段）。",
+            "2028 课税年起：12 期，从基期第 1 个月到基期最后一个月（第 3.6.5 段）。"
+          ] },
+          "每期最迟在当月 15 日缴付（第 107C(12) 条，第 3.6.4 段）。",
+          { h: "HASiL 的例子：12 月 31 日结账，每年预估 RM132,000" },
+          { list: [
+            "2026 课税年：每月 RM11,000，2026 年 2 月 15 日至 2027 年 1 月 15 日。",
+            "2027 课税年：每月 RM12,000，2027 年 2 月 15 日至 2027 年 12 月 15 日。",
+            "2028 课税年：每月 RM11,000，2028 年 1 月 15 日至 2028 年 12 月 15 日。"
+          ] },
+          "在这个例子里，2027 年 1 月 15 日缴付的是 2026 课税年的最后一期。其他结账月份的日期不同：例如 6 月 30 日结账的，2027 课税年分期是 2026 年 8 月 15 日至 2027 年 6 月 15 日。指南第 3.6.8 段有按结账月份列出的时间表。",
+          { h: "新开业的实体" },
+          "刚开始营运的实体，从基期第 6 个月起缴付（第 107C(6) 条，第 3.6.3 段）。2028 课税年的改变，不适用于基期在 2028 课税年结束的新开业实体（第 3.6.9 段）。",
+          { h: "提交和修改预估" },
+          { list: [
+            "e-CP204：营运中的实体，最迟在基期开始前 30 天提交；首个基期不少于六个月的新开业实体，在开始营运后三个月内提交。",
+            "预估不可少于上一课税年预估的 85%；上一年有修改的，以修改后的金额计算（第 107C(3) 条）。",
+            "e-CP204A：可在基期第 6、第 9 及/或第 11 个月修改。修改须合理，并依据当前财务资料（第 3.7.2、3.7.4 段）。HASiL 可以审查，并要求提供证明文件。",
+            "部分新开业的居民公司，普通股实缴资本不超过 RM250 万，在符合条件下可在一段期间内豁免提交预估（第 3.9 段）。"
+          ] },
+          { h: "迟缴、低估或没有提交" },
+          { list: [
+            "迟缴分期：未缴的该期金额加征 10%，不另发通知（第 107C(9) 条）。",
+            "实际税额减去预估和已缴预扣税后，差额超过实际税额的 30%：超出 30% 的部分加征 10%（第 107C(10) 条）。",
+            "没有提交预估、HASiL 没有发出 CP205、没有依第 120(1)(f) 条起诉，而且有应缴税：加征应缴税额的 10%（第 107C(10A) 条）。",
+            "有合理理由时，HASiL 可豁免全部或部分加征的金额（第 107C(11) 条）。"
+          ] },
+          "本文只是一般资讯的摘要。各种情况适用的条件和例子，请以指南原文为准。"
+        ]
+      },
+      sources: [
+        { label: { en: "HASiL: Operational Guideline No. 4/2026, estimate of tax payable under section 107C (PDF, Malay)", zh: "HASiL：操作指南第 4/2026 号，第 107C 条应缴税额预估（PDF，马来文）" }, url: "https://www.hasil.gov.my/wp-content/uploads/GARIS-PANDUAN-OPERASI-BIL.-4-TAHUN-2026-PENGEMUKAAN-ANGGARAN-CUKAI-KENA-DIBAYAR.pdf" },
+        { label: { en: "HASiL: announcement, 30 December 2026", zh: "HASiL：2026 年 12 月 30 日公告" }, url: "https://www.hasil.gov.my/butiran-media/?item=cGVuZ3VtdW1hbnwxMjk=" }
+      ]
+    },
+    /*
+     * DRAFT written 2026-12-31 by the scheduled intake review. Image from the Drive intake folder
+     * (2026-12-30_sst-sales-tax-refund-policy-4-5-2026.jpg, made with Grok). Every point was read on 2026-12-31 in
+     * RMCD Sales Tax Policy No. 4/2026 and No. 5/2026 (Malay PDFs, 4 pages each) and on the MySST Sales Tax Policy page.
+     * `published` is a placeholder: set it to the real date when the Owner says "publish".
+     */
+    {
+      slug: "sales-tax-policy-4-5-2026-refund-traders",
+      topic: "sst",
+      status: "published",
+      published: "2026-12-31",
+      reviewed: "2026-12-31",
+      image: {
+        src: "assets/img/knowledge/sales-tax-policy-4-5-2026-refund.jpg", width: 1080, height: 1440,
+        alt: {
+          en: "Infographic: Sales Tax Policy No. 4/2026 and No. 5/2026. From 1 January 2027 local traders or distributors who paid sales tax may claim a refund on specified goods sold to qualifying manufacturers, within 12 months of the invoice date.",
+          zh: "图解：销售税政策第 4/2026 号和第 5/2026 号：2027 年 1 月 1 日起，已缴销售税的本地贸易商或经销商，把指定货物卖给合格制造商后，可在发票日期起 12 个月内申请退税。"
+        }
+      },
+      title: {
+        en: "Sales tax refund for traders selling to qualifying manufacturers, from 1 January 2027 (Sales Tax Policy No. 4/2026 and No. 5/2026)",
+        zh: "卖货给合格制造商的贸易商：2027 年 1 月 1 日起可申请退还已缴销售税（销售税政策第 4/2026 号、第 5/2026 号）"
+      },
+      summary: {
+        en: "Two Customs policies let local traders or distributors claim back sales tax they paid on certain goods sold to qualifying manufacturers, subject to conditions and a 12-month claim period.",
+        zh: "关税局两份新政策：本地贸易商或经销商把某些货物卖给合格制造商，可申请退还自己已缴的销售税，须符合条件，并在 12 个月内申请。"
+      },
+      body: {
+        en: [
+          "The Royal Malaysian Customs Department published Sales Tax Policy No. 4/2026 and No. 5/2026 on MySST on 30 December 2026. Under section 35(3)(c) of the Sales Tax Act 2018, the Minister of Finance approved refunds of sales tax to local traders or distributors. Both take effect on 1 January 2027.",
+          { h: "Policy No. 4/2026: machinery, spare parts and equipment" },
+          { list: [
+            "Covers machinery, spare parts and equipment sold to qualifying manufacturers under Item 55, Schedule A, Sales Tax (Persons Exempted from Payment of Tax) Order 2018. The list is in the guide on MySST.",
+            "The manufacturer must operate in the principal customs area and hold a Manufacturing Licence or a licence exemption confirmation letter, a MIDA confirmation letter (SPM 1), and a valid local authority licence.",
+            "The trader must have paid the sales tax, and must sell the goods within 12 months of import, purchase or transport.",
+            "The goods must be new and unused, with no further process other than labelling, packing or repacking."
+          ] },
+          { h: "Policy No. 5/2026: inputs for pharmaceuticals, animal feed, fertiliser and pesticide" },
+          { list: [
+            "Item 2, Schedule B: all goods used to manufacture pharmaceutical products under Chapter 30 of the Customs Duties Order.",
+            "Items 5, 6 and 7, Schedule B: raw materials approved by the Minister of Finance for animal feed, fertiliser and pesticide.",
+            "The goods must be imported, bought from a registered manufacturer, or transported from a licensed warehouse, a licensed manufacturing warehouse or a free zone. The trader must not use or further process them.",
+            "The manufacturer must have a Schedule B non-registrant ID on MySST, use the goods directly, and hold a Manufacturing Licence or a licence exemption confirmation letter."
+          ] },
+          "Under both policies the supply chain is limited to one tier: the trader or distributor sells to the manufacturer, with no third party in between.",
+          { h: "How to claim" },
+          { list: [
+            "Apply within 12 months of the date the goods are sold (invoice date), to the Revenue Accounting Branch, Technical Services Division, of the state Customs office.",
+            "Submit Form JKDM No. 2; proof that sales tax was paid, such as Customs Form No. 1 or No. 9, the purchase invoice and proof of payment; the sales invoice and delivery note; and the manufacturer's licence or exemption letter.",
+            "Policy No. 4/2026 also requires the SPM 1 letter and the local authority licence."
+          ] },
+          "Both documents state that they may be amended if government policy changes. We read the Malay versions; the English here is our own summary. Please read the policies themselves before making a claim."
+        ],
+        zh: [
+          "马来西亚皇家关税局于 2026 年 12 月 30 日在 MySST 发布《销售税政策第 4/2026 号》和《第 5/2026 号》。财政部长依《2018 年销售税法令》第 35(3)(c) 条，批准向本地贸易商或经销商退还销售税。两份政策都从 2027 年 1 月 1 日起生效。",
+          { h: "第 4/2026 号：机器、零件和设备" },
+          { list: [
+            "适用于卖给合格制造商的机器、零件和设备，即《2018 年销售税（豁免缴税人士）令》附表 A 第 55 项。清单列在 MySST 的指南里。",
+            "制造商须在主要关税区运作，并持有制造业执照或执照豁免确认信、MIDA 确认信（SPM 1），以及地方政府发出的有效执照。",
+            "贸易商须已缴销售税，并在进口、购买或运输日期起 12 个月内售出货物。",
+            "货物须全新、未使用过；除了贴标、包装或重新包装，不可再做其他加工。"
+          ] },
+          { h: "第 5/2026 号：药品、饲料、肥料、农药的投入品" },
+          { list: [
+            "附表 B 第 2 项：用于制造药品（关税令第 30 章）的所有货物。",
+            "附表 B 第 5、6、7 项：经财政部长批准、用于制造饲料、肥料和农药的原料。",
+            "货物须为进口、向注册制造商购买，或从持牌仓库、持牌制造仓库或自由区运出。贸易商不可使用或再加工。",
+            "制造商须在 MySST 有附表 B 的 non-registrant ID、直接使用这些货物，并持有制造业执照或执照豁免确认信。"
+          ] },
+          "两份政策都规定供应链只限一层：贸易商或经销商直接卖给制造商，中间没有第三方。",
+          { h: "怎样申请" },
+          { list: [
+            "在货物售出日期（发票日期）起 12 个月内，向州关税局技术服务组税收会计科提出申请。",
+            "提交 JKDM No. 2 表格；已缴销售税的证明，例如关税表格 No. 1 或 No. 9、购买发票和付款证明；销售发票和送货单；制造商的执照或豁免确认信。",
+            "第 4/2026 号另外要求 SPM 1 确认信和地方政府执照。"
+          ] },
+          "两份文件都注明：政府政策如有改变，可再作修订。我们读的是马来文版，本文是我们自己的摘要。申请前请先阅读政策原文。"
+        ]
+      },
+      sources: [
+        { label: { en: "Royal Malaysian Customs Department: Sales Tax Policy No. 4/2026, 30 December 2026 (PDF, Malay)", zh: "马来西亚皇家关税局：销售税政策第 4/2026 号，2026 年 12 月 30 日（PDF，马来文）" }, url: "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/Sales%20Tax%20Policy/MS/DASAR%20BIL%204-2026--29.12.2026.pdf" },
+        { label: { en: "Royal Malaysian Customs Department: Sales Tax Policy No. 5/2026, 30 December 2026 (PDF, Malay)", zh: "马来西亚皇家关税局：销售税政策第 5/2026 号，2026 年 12 月 30 日（PDF，马来文）" }, url: "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/Sales%20Tax%20Policy/MS/DASAR%20BIL%205-2026--REFUND%20B5%2CB6%2CB7-Edited%2029.12.2026...V2.pdf" },
+        { label: { en: "MySST: Sales Tax Policy page", zh: "MySST：销售税政策页" }, url: "https://mysst.customs.gov.my/sales-tax-policy/" }
+      ]
+    },
+    /*
+     * DRAFT written 2026-12-31 by the scheduled intake review. Image from the Drive intake folder
+     * (2026-12-30_lhdn-44-6-iot-guideline-2-dec-2026.jpg, made with Grok). Read on 2026-12-31: the HASiL guidelines
+     * dated 2 December 2026 (paras 1.2, 4.6-4.10, 5.10-5.12, 8, 11, 12) and the version of 23 October 2025
+     * (paras 4.1, 4.8, 5.10-5.12, 8, 11), compared paragraph by paragraph, and the HASiL announcement page.
+     * `published` is a placeholder: set it to the real date when the Owner says "publish".
+     */
+    {
+      slug: "section-44-6-donation-bodies-guidelines-2026",
+      topic: "income-tax",
+      status: "published",
+      published: "2026-12-31",
+      reviewed: "2026-12-31",
+      image: {
+        src: "assets/img/knowledge/section-44-6-iot-guideline-dec-2026.jpg", width: 1080, height: 1440,
+        alt: {
+          en: "Infographic: HASiL guidelines dated 2 December 2026 for bodies approved under section 44(6). Approval of up to 10 years, a new receipt note from 1 January 2027, online submission, and new sections on sports activities and the Social Exchange platform.",
+          zh: "图解：HASiL 2026 年 12 月 2 日第 44(6) 条批准机构指南：批准期最长 10 年、2027 年 1 月 1 日起收据用新注明、一律在线提交，以及体育活动和 Social Exchange 平台的新段落。"
+        }
+      },
+      title: {
+        en: "Donation bodies approved under section 44(6): main changes in HASiL's guidelines dated 2 December 2026",
+        zh: "第 44(6) 条批准的捐款机构：HASiL 2026 年 12 月 2 日新版指南的主要改变"
+      },
+      summary: {
+        en: "Approvals may now run up to 10 years, official receipts need a new note from 1 January 2027, and submissions go online. The 10% limit for donors is unchanged.",
+        zh: "批准期最长可达 10 年；2027 年 1 月 1 日起正式收据要用新的注明；申请和文件一律在线提交。捐款人 10% 的扣除上限没有改变。"
+      },
+      body: {
+        en: [
+          "On 29 December 2026 HASiL announced new guidelines on approval under section 44(6) of the Income Tax Act 1967 for institutions, organisations and funds. The guidelines are dated 2 December 2026 and replace the version of 23 October 2025. They do not cover houses of worship, schools or hospital welfare funds, which have separate guidelines.",
+          { h: "1. Approval of up to 10 years (para 8.1)" },
+          "New approvals and extensions granted on or after 27 November 2025 may run up to 10 years. The old version said up to five years. Approvals of up to five years given before that date continue until they expire; the next extension may be considered for up to 10 years, subject to conditions.",
+          { h: "2. New note on receipts from 1 January 2027 (para 4.8(h))" },
+          "The note goes at the bottom left of the receipt, or in a space where it can be clearly seen: \"Potongan Di Bawah Subseksyen 44(6) Akta Cukai Pendapatan 1967: No. Kelulusan: XXXX, Tempoh kuat kuasa: hh/bb/tttt hingga hh/bb/tttt\". The old version used \"No. Rujukan: LHDN.AG.600-12/1/4-6.XXXX\". For an e-Invoice, the same details go in the product or service description field (para 4.9).",
+          { h: "3. Online submission and yearly self-review" },
+          { list: [
+            "From 15 June 2026, applications, information and documents under the guidelines must be sent through online services: e-Derma on MyTax, or the HASiL portal, depending on the type (para 4.6).",
+            "Every approved body completes a self-compliance review form (Lampiran BPK) each year from YA 2026 and submits it with its yearly documents (para 8.3)."
+          ] },
+          { h: "4. New sections" },
+          { list: [
+            "Institutions and organisations, but not funds, may use part of their income for sports activities. It is limited to surplus income after spending on their objectives and running costs, and the activity must meet the criteria in the guidelines (para 5.12).",
+            "Institutions and organisations may list social impact projects on the Securities Commission's Social Exchange platform, subject to conditions (para 4.10). The platform operator's 8% fee counts towards the 20% limit on operating and administrative spending.",
+            "For funds, the guidelines now state that operating and administrative spending may not exceed 20% of the previous year's income (para 5.10.2)."
+          ] },
+          { h: "For donors: no change (para 11)" },
+          "Cash donations to an approved body, supported by an official receipt, are deductible up to 10% of the aggregate income of the individual or company. Donations in kind do not qualify for a tax deduction receipt.",
+          "This is a summary of the main points, not a full list of changes. Please read the guidelines themselves."
+        ],
+        zh: [
+          "HASiL 于 2026 年 12 月 29 日公告《1967 年所得税法令》第 44(6) 条批准机构、组织和基金的新版指南。指南日期是 2026 年 12 月 2 日，取代 2025 年 10 月 23 日的版本。宗教场所、学校和医院福利基金另有指南，不在这份指南范围内。",
+          { h: "1. 批准期最长 10 年（第 8.1 段）" },
+          "2025 年 11 月 27 日或之后批准的新申请和延期，最长可达 10 年。旧版写的是最长五年。在那之前已获最长五年批准的，维持到期满；之后的延期申请，在符合条件下最长可考虑 10 年。",
+          { h: "2. 2027 年 1 月 1 日起收据用新注明（第 4.8(h) 段）" },
+          "在收据左下角，或可以清楚看见的位置注明：「Potongan Di Bawah Subseksyen 44(6) Akta Cukai Pendapatan 1967: No. Kelulusan: XXXX，Tempoh kuat kuasa: hh/bb/tttt hingga hh/bb/tttt」。旧版写的是「No. Rujukan: LHDN.AG.600-12/1/4-6.XXXX」。开电子发票时，同样的资料填在「产品或服务说明」栏（第 4.9 段）。",
+          { h: "3. 在线提交和每年自我检查" },
+          { list: [
+            "2026 年 6 月 15 日起，指南要求的申请、资料和文件须经在线服务提交：按类别使用 MyTax 的 e-Derma 或 HASiL 网站（第 4.6 段）。",
+            "每个获批机构从 2026 课税年起，每年填写自我合规检查表（Lampiran BPK），与年度文件一起提交（第 8.3 段）。"
+          ] },
+          { h: "4. 新增的段落" },
+          { list: [
+            "机构和组织（不包括基金）可把部分收入用于体育活动，只限扣除宗旨活动和营运行政开支后的盈余，活动也须符合指南列出的条件（第 5.12 段）。",
+            "机构和组织可在证券委员会的 Social Exchange 平台列出社会影响项目，须符合条件（第 4.10 段）。平台营运者收取的 8% 费用，算进营运和行政开支的 20% 上限。",
+            "基金方面，指南现在写明营运和行政开支不可超过上一年收入的 20%（第 5.10.2 段）。"
+          ] },
+          { h: "捐款人：没有改变（第 11 段）" },
+          "向获批机构捐现金，凭正式收据可以扣税，上限是个人或公司总收入的 10%。实物捐赠不能获得扣税收据。",
+          "本文只列主要内容，不是全部改变的清单，请以指南原文为准。"
+        ]
+      },
+      sources: [
+        { label: { en: "HASiL: guidelines on section 44(6) approval, 2 December 2026 (PDF, Malay)", zh: "HASiL：第 44(6) 条批准指南，2026 年 12 月 2 日（PDF，马来文）" }, url: "https://www.hasil.gov.my/wp-content/uploads/GARIS-PANDUAN-KPHDN-DI-BAWAH-SUBSEKSYEN-446-AKTA-CUKAI-PENDAPATAN-1967.pdf" },
+        { label: { en: "HASiL: previous version of the guidelines (PDF, Malay)", zh: "HASiL：旧版指南（PDF，马来文）" }, url: "https://www.hasil.gov.my/wp-content/uploads/garisp-1.pdf" },
+        { label: { en: "HASiL: announcements (29 December 2026)", zh: "HASiL：公告页（2026 年 12 月 29 日）" }, url: "https://www.hasil.gov.my/media/pengumuman/" }
+      ]
+    },
+    /*
+     * DRAFT written 2026-12-31 by the scheduled intake review. Image from the Drive intake folder
+     * (2026-12-29_lhdn-public-ruling-8-2026-pre-operational-expenses.jpg, made with Grok). Every point was read on
+     * 2026-12-31 in HASiL Public Ruling No. 8/2026 (PDF, Malay, 23 pages) and on the HASiL announcement page.
+     * The gazetted Rules themselves were not opened. The HRD levy point (para 8.6) is not on the image.
+     * `published` is a placeholder: set it to the real date when the Owner says "publish".
+     */
+    {
+      slug: "public-ruling-8-2026-pre-operational-expenses",
+      topic: "income-tax",
+      status: "published",
+      published: "2026-12-31",
+      reviewed: "2026-12-31",
+      image: {
+        src: "assets/img/knowledge/public-ruling-8-2026-pre-operational.jpg", width: 1080, height: 1440,
+        alt: {
+          en: "Infographic: HASiL Public Ruling No. 8/2026 on expenses incurred before a business starts: general rule, incorporation expenses, staff training and recruitment, and franchise fees.",
+          zh: "图解：HASiL 公共裁决第 8/2026 号，开业前的费用：一般原则、公司注册费用、员工培训与招聘、特许经营加盟费。"
+        }
+      },
+      title: {
+        en: "Expenses before a business starts: which are deductible? (HASiL Public Ruling No. 8/2026)",
+        zh: "开业前的费用，哪些可以扣税？（HASiL 公共裁决第 8/2026 号）"
+      },
+      summary: {
+        en: "Expenses before commencement are generally not deductible. The ruling explains the listed exceptions, including incorporation costs, staff training, recruitment and local franchise fees.",
+        zh: "开业前的费用一般不能扣税。这份裁决说明列明的例外，包括公司注册费用、员工培训、招聘费用和本地特许经营加盟费。"
+      },
+      body: {
+        en: [
+          "HASiL issued Public Ruling No. 8/2026 on 28 December 2026. It is the second edition and replaces Public Ruling No. 11/2013 of 18 November 2013. A public ruling sets out how HASiL interprets the law; most paragraphs here are carried over and renumbered.",
+          { h: "General rule (paras 4 and 5)" },
+          { list: [
+            "Expenses incurred before a business commences are generally not deductible. Schedule 4B of the Income Tax Act 1967 and the Rules listed in the ruling allow certain items.",
+            "When a business commences depends on the facts of each case. Examples of commencement are buying raw materials (manufacturing), buying goods for resale (retail), and planting the first seedlings or buying livestock (agriculture).",
+            "Buying raw materials before the machines are ready, or a trial run only to test the machines, does not count as commencement."
+          ] },
+          { h: "Incorporation expenses (para 7)" },
+          { list: [
+            "Applies to companies incorporated in Malaysia on or after 13 September 2003 with authorised capital of not more than RM2,500,000, from YA 2004.",
+            "Covers items such as preparing and printing the memorandum and articles, registration and statutory document costs with fees and stamp duty, preliminary contracts, the company seal and underwriting commission.",
+            "They are treated as incurred in the basis period for the YA in which the business commences. In HASiL's Example 5, secretarial fees, travel and sundry costs were not allowed."
+          ] },
+          { h: "Staff training (paras 8 and 9)" },
+          { list: [
+            "Single deduction: training that gives employees the basic skills needed for the company to commence business, incurred within one year before commencement, and of a type allowed under section 33.",
+            "Double deduction: manufacturing companies that have not commenced business, on the amount paid to the training institution for training of Malaysian employees under a MIDA-approved programme or at an institution approved by the Minister of Finance.",
+            "Companies contributing to the Human Resources Development Fund do not qualify for that double deduction (para 8.6)."
+          ] },
+          { h: "Recruitment (para 11)" },
+          "A Malaysian resident may deduct recruitment expenses incurred within one year before commencement, such as job fairs and payments to employment agencies and head-hunters. They are treated as incurred on the date the business commences. Salaries paid before commencement are not recruitment expenses (Example 11).",
+          { h: "Franchise fees (para 12)" },
+          "A resident franchisee may deduct a non-refundable franchise fee paid to the franchisor before the franchise business commences, in a lump sum or by instalments. Royalties and other periodic payments are not included. It must be a local franchise brand that meets the conditions in the ruling; where the franchisor is a company, at least 70% of its issued share capital must be owned by Malaysian citizens.",
+          "The ruling also covers approved overseas ventures, REITs and integrated refinery and petrochemical projects. This is a summary for general information. Please read the ruling for the full conditions."
+        ],
+        zh: [
+          "HASiL 于 2026 年 12 月 28 日发布《公共裁决第 8/2026 号》。这是第二版，取代 2013 年 11 月 18 日的第 11/2013 号。公共裁决说明 HASiL 怎样解释法律；这一版多数段落沿用旧版并重新编号。",
+          { h: "一般原则（第 4、5 段）" },
+          { list: [
+            "开业前的费用一般不能扣税。《1967 年所得税法令》附表 4B 和裁决列出的规则，准许扣除某些项目。",
+            "什么时候算开业，要看每个个案的事实。算开业的例子：制造业购买原料、零售业购入转售的货品、农业种下首批种苗或购入牲畜。",
+            "机器还不能运作时购买原料，或只为测试机器的 trial run，不算开业。"
+          ] },
+          { h: "公司注册费用（第 7 段）" },
+          { list: [
+            "适用于 2003 年 9 月 13 日或之后在马来西亚注册、法定资本不超过 RM2,500,000 的公司，自 2004 课税年起。",
+            "包括拟备和印制公司章程、公司注册及法定文件的费用和印花税、初步合约、公司印章、包销佣金等。",
+            "这些费用视为在开业那个课税年的基期产生。HASiL 的例子 5 里，秘书费、交通费和杂费不获扣除。"
+          ] },
+          { h: "员工培训（第 8、9 段）" },
+          { list: [
+            "扣除一次：让员工掌握基本技能、使公司可以开业的培训，在开业前一年内产生，而且属于第 33 条可扣的类型。",
+            "双重扣除：还没开业的制造业公司，为大马公民员工参加 MIDA 批准的培训计划，或财政部长批准的培训机构的课程，付给培训机构的金额。",
+            "有缴纳人力资源发展基金（HRDF）的公司，不能享有这项双重扣除（第 8.6 段）。"
+          ] },
+          { h: "招聘费用（第 11 段）" },
+          "马来西亚居民在开业前一年内的招聘费用可以扣除，例如参加招聘会、付给职业介绍所和 head-hunter 的费用，视为在开业日产生。开业前付的薪金不算招聘费用（例子 11）。",
+          { h: "特许经营加盟费（第 12 段）" },
+          "居民加盟商在特许经营业务开始前付给特许人、不可退回的加盟费可以扣除，一次付清或分期付都可以。权利金和其他定期付款不包括在内。品牌须是符合裁决条件的本地特许经营品牌；特许人是公司的，至少 70% 已发行股本须由马来西亚公民持有。",
+          "裁决也涵盖获批准的海外投资、REIT，以及炼油与石化综合发展项目。本文只是一般资讯的摘要，完整条件请以裁决原文为准。"
+        ]
+      },
+      sources: [
+        { label: { en: "HASiL: Public Ruling No. 8/2026, 28 December 2026 (PDF, Malay)", zh: "HASiL：公共裁决第 8/2026 号，2026 年 12 月 28 日（PDF，马来文）" }, url: "https://www.hasil.gov.my/wp-content/uploads/KETETAPAN-UMUM-NO.-8-2026-PERBELANJAAN-PRAOPERASI-PERNIAGAAN.pdf" },
+        { label: { en: "HASiL: Public Rulings page", zh: "HASiL：公共裁决列表页" }, url: "https://www.hasil.gov.my/undang-undang/ketetapan-umum/" }
+      ]
+    },
+    /*
+     * DRAFT written 2026-12-31 by the scheduled intake review. Image from the Drive intake folder
+     * (2026-12-28_lhdn-public-ruling-7-2026-appeal-relief.jpg, made with Grok). Every point was read on 2026-12-31 in
+     * HASiL Public Ruling No. 7/2026 (PDF, Malay, 34 pages) and on the HASiL announcement page. The six-month limit
+     * for returns with no chargeable income (para 13.3) is not on the image.
+     * `published` is a placeholder: set it to the real date when the Owner says "publish".
+     */
+    {
+      slug: "public-ruling-7-2026-tax-appeal-relief",
+      topic: "income-tax",
+      status: "published",
+      published: "2026-12-31",
+      reviewed: "2026-12-31",
+      image: {
+        src: "assets/img/knowledge/public-ruling-7-2026-appeal-relief.jpg", width: 1080, height: 1440,
+        alt: {
+          en: "Infographic: HASiL Public Ruling No. 7/2026. Form Q within 30 days of the notice of assessment, Form N within seven years from YA 2020, and section 131 relief for errors in a return within five years.",
+          zh: "图解：HASiL 公共裁决第 7/2026 号：评估通知送达后 30 天内交 Borang Q；2020 课税年起逾期上诉 Borang N 限 7 年内；报税表有错，依第 131 条在 5 年内申请减免。"
+        }
+      },
+      title: {
+        en: "Disagree with a tax assessment? Time limits for appeals and relief (HASiL Public Ruling No. 7/2026)",
+        zh: "不同意税务评估？上诉与申请减免的时限（HASiL 公共裁决第 7/2026 号）"
+      },
+      summary: {
+        en: "Form Q within 30 days, Form N for late appeals, and section 131 relief for mistakes in a return: the time limits and conditions in HASiL's updated ruling.",
+        zh: "30 天内交 Borang Q、逾期上诉用 Borang N、报税表有错可依第 131 条申请减免：HASiL 新版裁决里的时限和条件。"
+      },
+      body: {
+        en: [
+          "HASiL issued Public Ruling No. 7/2026 on 24 December 2026. It is the fifth edition and replaces Public Ruling No. 7/2020 of 7 October 2020. It explains appeals against an assessment and applications for relief.",
+          { h: "Appeal within time: Form Q" },
+          { list: [
+            "File Form Q within 30 days after the notice of assessment is served (section 99(1), para 4.5). This covers assessments after an audit or investigation, and estimated assessments made because a return was not submitted or was late.",
+            "Companies, LLPs, trust bodies and co-operatives appealing an estimated assessment under section 90(3) must file Form Q together with the return for that year, within the same 30 days (section 99(1A), para 4.8.1).",
+            "Other persons do not have to file the return at the same time as Form Q, but must still submit it (para 4.8.3).",
+            "Form Q must be signed by the taxpayer; a tax agent or lawyer may not sign it (paras 7.3 and 7.4).",
+            "Form Q may also be submitted online through e-Rayuan Taksiran on MyTax (para 7.6, a new paragraph in this edition). An application for more time under Form N may be made the same way (para 9.5)."
+          ] },
+          "A deemed assessment based on the taxpayer's own return generally cannot be appealed this way. The exception is where the taxpayer disagrees with the treatment in a public ruling or HASiL's stated position at that time (paras 4.2 and 4.3).",
+          { h: "Late appeal: Form N" },
+          { list: [
+            "Form N applies for more time and needs good reasons, such as long hospitalisation or a natural disaster (para 9.2).",
+            "From YA 2020, it must be filed within seven years after the 30-day period ends (section 100, para 9.3). There is no such limit for earlier years.",
+            "If approved, HASiL issues Form CP15A and Form Q is due 30 days from the date of that form (para 9.7)."
+          ] },
+          { h: "Mistake in your own return: section 131 relief" },
+          { list: [
+            "All tax for that year must have been paid, and the assessment must be excessive because of an error or mistake in the return.",
+            "Apply in writing, by letter or Form CP15C, within five years after the end of the YA in which the assessment was deemed made (para 13.1.7).",
+            "HASiL's example: a YA 2022 return submitted on 30 April 2023 left out a deduction. The last day to apply is 31 December 2028.",
+            "If the return showed no chargeable income, a different limit applies to errors or mistakes: six months from the date the return was submitted (section 97A(5), para 13.3.2)."
+          ] },
+          { h: "Appeals already with the Special Commissioners" },
+          "From 1 January 2025, changes to the grounds of appeal in Form Q must be made within six months of receiving HASiL's written notice that the appeal has been sent to the Special Commissioners of Income Tax (para 8.4).",
+          "This is a summary for general information and does not say whether a particular appeal or application will succeed. Please read the ruling itself."
+        ],
+        zh: [
+          "HASiL 于 2026 年 12 月 24 日发布《公共裁决第 7/2026 号》。这是第五版，取代 2020 年 10 月 7 日的第 7/2020 号，说明对税务评估的上诉和减免申请。",
+          { h: "期限内上诉：Borang Q" },
+          { list: [
+            "评估通知送达后 30 天内提交 Borang Q（第 99(1) 条，第 4.5 段）。适用于审计或调查后的评估，以及没交或迟交报税表而作出的估计评估。",
+            "公司、LLP、信托团体和合作社，对第 90(3) 条估计评估上诉，须在同样的 30 天内把 Borang Q 连同该年报税表一起提交（第 99(1A) 条，第 4.8.1 段）。",
+            "其他人不必同时提交报税表，但仍须补交（第 4.8.3 段）。",
+            "Borang Q 须由纳税人签名，税务代理或律师不能代签（第 7.3、7.4 段）。",
+            "Borang Q 也可经 MyTax 的 e-Rayuan Taksiran 在线提交（第 7.6 段，这一版新增的段落）。用 Borang N 申请延长时间，同样可以在线提交（第 9.5 段）。"
+          ] },
+          "依自己报税表得出的视同评估，一般不能这样上诉。例外是纳税人不同意公共裁决或 HASiL 当时立场的税务处理（第 4.2、4.3 段）。",
+          { h: "逾期上诉：Borang N" },
+          { list: [
+            "Borang N 用来申请延长时间，须有充分理由，例如长期住院或天灾（第 9.2 段）。",
+            "2020 课税年起，须在 30 天期限届满后七年内提交（第 100 条，第 9.3 段）。更早的课税年没有这个时限。",
+            "获准后，HASiL 发出 CP15A 表格，Borang Q 须在该表格日期起 30 天内提交（第 9.7 段）。"
+          ] },
+          { h: "自己的报税表有错：第 131 条减免" },
+          { list: [
+            "须已缴清该课税年的全部税款，而且评估是因为报税表的错误而过高。",
+            "在视同评估的课税年结束后五年内，以信函或 CP15C 表格书面申请（第 13.1.7 段）。",
+            "HASiL 的例子：2022 课税年报税表在 2023 年 4 月 30 日提交，漏报一项扣除，最迟可在 2028 年 12 月 31 日申请。",
+            "如果报税表没有应课税收入，错误或遗漏适用另一个时限：提交报税表日期起六个月内（第 97A(5) 条，第 13.3.2 段）。"
+          ] },
+          { h: "上诉已交到所得税特别专员" },
+          "2025 年 1 月 1 日起，修改 Borang Q 的上诉理由，须在收到 HASiL 书面通知（上诉已提交所得税特别专员）之日起六个月内提出（第 8.4 段）。",
+          "本文只是一般资讯的摘要，不就个别上诉或申请能否成功作出结论，请以裁决原文为准。"
+        ]
+      },
+      sources: [
+        { label: { en: "HASiL: Public Ruling No. 7/2026, 24 December 2026 (PDF, Malay)", zh: "HASiL：公共裁决第 7/2026 号，2026 年 12 月 24 日（PDF，马来文）" }, url: "https://www.hasil.gov.my/wp-content/uploads/KETETAPAN-UMUM-NO.7.2026_RAYUAN-TERHADAP-SESUATU-TAKSIRAN-DAN-PERMOHONAN-RELIF.pdf" },
+        { label: { en: "HASiL: Public Rulings page", zh: "HASiL：公共裁决列表页" }, url: "https://www.hasil.gov.my/undang-undang/ketetapan-umum/" }
+      ]
+    },
+    /*
+     * DRAFT written 2026-12-22 by the scheduled intake review. Image from the Drive intake folder
+     * (2026-12-21_lhdn-foreign-ecommerce-einvoice-v4-10.jpg, made with Grok). Every point was read on
+     * 2026-12-22 in the IRBM e-Invoice Specific Guideline Version 4.10 (PDF, 158 pages: cover, Summary of
+     * Changes p.6, Sections 14.7-14.9 pp.124-138, Section 8.3) and the General FAQs updated 16 December 2026
+     * (PDF, 62 pages: cover, Q81 p.30, Q105-Q106 p.51, Q110 p.52), and on the HASiL guidelines page.
+     * Published 2026-12-31 (Owner said "publish") after re-reading both PDFs. Two changes at publish time:
+     * (1) FAQ 110 says the MSME continues to issue e-Invoices "to foreign e-commerce platform providers";
+     *     the draft and the image said "to buyers". The text is corrected.
+     * (2) The image carries the same mistake, so the article is published WITHOUT an image. The held copy is
+     *     reference/einvoice-foreign-ecommerce-v4-10-held-2026-12-31.jpg; Grok has been asked to redo it.
+     *     When a corrected image is approved, add back an `image` block (1080 x 1440) after `reviewed`.
+     */
+    {
+      slug: "e-invoice-foreign-ecommerce-platforms-2027",
+      topic: "e-invoice",
+      status: "published",
+      published: "2026-12-31",
+      reviewed: "2026-12-31",
+      title: {
+        en: "e-Invoice for foreign e-commerce platforms from 1 January 2027, and the transitional rules until 31 December 2027",
+        zh: "境外电商平台 2027 年 1 月 1 日起实施电子发票，以及至 2027 年 12 月 31 日的过渡安排"
+      },
+      summary: {
+        en: "IRBM's e-Invoice Specific Guideline Version 4.10 (16 December 2026) adds Sections 14.7 to 14.9: from 1 January 2027 foreign e-commerce platform providers issue e-Invoices to purchasers, self-billed e-Invoices to merchants, and e-Invoices for platform charges. The updated FAQs keep some obligations on Malaysian buyers and MSMEs until 31 December 2027.",
+        zh: "内陆税收局 2026 年 12 月 16 日发布的电子发票专项指南第 4.10 版新增第 14.7 至 14.9 条：2027 年 1 月 1 日起，境外电商平台须向买家开电子发票、向商家开自开电子发票，并就平台费用开电子发票。同日更新的常见问答写明，马来西亚买家和中小微企业的部分责任延续到 2027 年 12 月 31 日。"
+      },
+      body: {
+        en: [
+          "On 16 December 2026 the Inland Revenue Board of Malaysia (IRBM / HASiL) published the e-Invoice Specific Guideline (Version 4.10), issued under section 134A of the Income Tax Act 1967. It replaces Version 4.9 issued on 7 September 2026. The Summary of Changes lists an amendment to Sections 14.4 to 14.6 (local e-commerce) and the addition of Sections 14.7 to 14.9. The General FAQs were updated on the same day.",
+          "The Guideline states: effective 1 January 2027, foreign e-commerce platform providers are also required to implement e-Invoice for e-commerce transactions.",
+          { h: "1. e-Invoice to the purchaser (Section 14.7)" },
+          { list: [
+            "The foreign platform provider assumes the role of Supplier and issues an e-Invoice if the purchaser requests one, or a receipt if not (14.7.2, 14.7.4).",
+            "For purchasers who do not need an e-Invoice, the platform may aggregate the transactions monthly and submit a consolidated e-Invoice to IRBM within 7 calendar days after the month end, except for the activities or transactions in Table 3.6 of the Guideline, where consolidation is not allowed (14.7.3).",
+            "The merchant or service provider does not need to issue an e-Invoice or receipt to the purchaser for these sales (14.7.5)."
+          ] },
+          { h: "2. Self-billed e-Invoice to the merchant (Section 14.8)" },
+          { list: [
+            "The foreign platform provider issues a self-billed e-Invoice to the merchant or service provider for all transactions concluded on the platform (14.8.2). The merchant is the Supplier; the platform is the Buyer and takes on the issuing (14.8.3).",
+            "The platform may create and submit these self-billed e-Invoices in line with how often it already issues statements to merchants, for example daily, weekly, monthly or bi-monthly (14.8.6)."
+          ] },
+          { h: "3. e-Invoice for platform charges (Section 14.9)" },
+          "When the foreign platform provider charges the merchant or service provider for using the platform, it issues an e-Invoice for those charges as Supplier (14.9.2, 14.9.3).",
+          { h: "Not required: foreign merchant to foreign purchaser" },
+          "Where the transaction is between a foreign merchant or service provider and a foreign purchaser, the platform does not need to issue the e-Invoice to the purchaser (14.7.6), the self-billed e-Invoice to the merchant (14.8.4), or the e-Invoice for the related platform charges (14.9.4).",
+          "The Guideline also states that these e-Invoices are issued only for complying with tax legislation (such as the Income Tax Act 1967) and do not change the nature of the transaction or the commercial liability (14.7.2, 14.8.2).",
+          { h: "Until 31 December 2027: what the FAQs say" },
+          { list: [
+            "Malaysian buyers (FAQ 81): in a foreign e-commerce transaction under Section 14.7, a Malaysian buyer shall issue self-billed e-Invoices until 31 December 2027, following Section 8.3 of the Guideline.",
+            "MSME sellers (FAQ 110): sales through a physical store still need e-Invoices. For sales through e-commerce platforms, the obligation generally rests with the local and foreign platform providers; however, notwithstanding Section 14.8, an MSME shall continue to issue e-Invoices to foreign e-commerce platform providers for foreign e-commerce transactions until 31 December 2027.",
+            "Below RM3 million (FAQ 106): an MSME with annual turnover or revenue below RM3 million that sells on an e-commerce platform must still provide its details to the platform, because the platform issues the e-Invoice or self-billed e-Invoice for all transactions on it.",
+            "Exempted taxpayers (FAQ 105): taxpayers exempted from issuing e-Invoices under section 1.6.1 of the e-Invoice Guideline are not required to issue consolidated or self-billed e-Invoices."
+          ] },
+          "This is a summary for general information. It does not say how a particular business is affected; please read the Guideline and FAQs themselves."
+        ],
+        zh: [
+          "马来西亚内陆税收局（LHDN / HASiL）于 2026 年 12 月 16 日发布《电子发票专项指南》（e-Invoice Specific Guideline）第 4.10 版，依据是《1967 年所得税法》第 134A 条。它取代 2026 年 9 月 7 日发布的第 4.9 版。「修改摘要」列出两项：修订第 14.4 至 14.6 条（本地电商），新增第 14.7 至 14.9 条。同一天，《电子发票常见问答》（General FAQs）也更新了。",
+          "指南写明：自 2027 年 1 月 1 日起，境外电商平台也须就电商交易实施电子发票。",
+          { h: "一、向买家开电子发票（第 14.7 条）" },
+          { list: [
+            "境外电商平台以「供应商」的身份，买家要求时开电子发票，没有要求时开收据（第 14.7.2、14.7.4 条）。",
+            "不需要电子发票的买家，平台可以按月汇总，在月底后 7 个历日内向内陆税收局提交合并电子发票；但指南表 3.6 所列、不准合并的活动或交易除外（第 14.7.3 条）。",
+            "商家或服务提供者不需要就这些销售向买家开电子发票或收据（第 14.7.5 条）。"
+          ] },
+          { h: "二、向商家开自开电子发票（第 14.8 条）" },
+          { list: [
+            "境外电商平台须就平台上成交的所有交易，向商家或服务提供者开自开电子发票（第 14.8.2 条）。商家是供应商，平台是买方并负责开票（第 14.8.3 条）。",
+            "平台可以按现有给商家发对账单的频率（例如每日、每周、每月、每两个月）开具并提交自开电子发票（第 14.8.6 条）。"
+          ] },
+          { h: "三、平台费用开电子发票（第 14.9 条）" },
+          "境外电商平台向商家或服务提供者收取平台使用费时，须以供应商身份就这些费用开电子发票（第 14.9.2、14.9.3 条）。",
+          { h: "不需要开的情况：境外商家卖给境外买家" },
+          "境外商家或服务提供者与境外买家之间的交易，平台不需要向买家开电子发票（第 14.7.6 条），不需要向商家开自开电子发票（第 14.8.4 条），相关平台费用也不需要开电子发票（第 14.9.4 条）。",
+          "指南也写明：平台开这些电子发票只是为了遵守税法（例如《1967 年所得税法》），不改变交易的性质，也不改变相关的商业责任（第 14.7.2、14.8.2 条）。",
+          { h: "到 2027 年 12 月 31 日为止：常见问答怎么说" },
+          { list: [
+            "马来西亚买家（第 81 题）：在第 14.7 条所说的境外电商交易中，马来西亚买家须按指南第 8.3 条继续开自开电子发票，直到 2027 年 12 月 31 日。",
+            "中小微企业卖家（第 110 题）：实体店的销售照常要开电子发票。电商平台上的销售，原则上由本地和境外电商平台负责开票；但尽管有第 14.8 条，中小微企业就境外电商交易仍须继续向境外电商平台开电子发票，直到 2027 年 12 月 31 日。",
+            "营业额低于 RM300 万（第 106 题）：全年营业额或收入低于 RM300 万、在电商平台卖货的中小微企业，仍须向平台提供资料，因为平台要为平台上的所有交易开电子发票或自开电子发票。",
+            "获豁免的纳税人（第 105 题）：依电子发票指南第 1.6.1 条获豁免开电子发票的纳税人，不需要开合并电子发票和自开电子发票。"
+          ] },
+          "本文只是一般资讯的摘要，不就个别企业受到什么影响作出结论，请以指南和常见问答原文为准。"
+        ]
+      },
+      sources: [
+        { label: { en: "IRBM: e-Invoice Specific Guideline, Version 4.10 (16 December 2026), Summary of Changes and Sections 14.7 to 14.9 (PDF)", zh: "内陆税收局：《电子发票专项指南》第 4.10 版（2026 年 12 月 16 日），修改摘要及第 14.7 至 14.9 条（PDF）" }, url: "https://www.hasil.gov.my/wp-content/uploads/IRBM-e-Invoice-Specific-Guideline.pdf" },
+        { label: { en: "IRBM: Implementation of e-Invoice in Malaysia, FAQs (updated 16 December 2026), questions 81, 105, 106 and 110 (PDF)", zh: "内陆税收局：《马来西亚电子发票实施常见问答》（2026 年 12 月 16 日更新），第 81、105、106、110 题（PDF）" }, url: "https://www.hasil.gov.my/wp-content/uploads/lhdnm-e-invoice-general-faqs.pdf" },
+        { label: { en: "HASiL: e-Invoice guidelines page (last updated 16 December 2026)", zh: "HASiL：电子发票指南页（最后更新 2026 年 12 月 16 日）" }, url: "https://www.hasil.gov.my/en/e-invois/rujukan-pelaksanaan-e-invois/garis-panduan/" }
+      ]
+    },
+    /*
+     * DRAFT written 2026-12-18 by the scheduled intake review. Image from the Drive intake folder
+     * (2026-12-18_sst-amusement-theme-park-exemption-policy-9-2026.jpg, made with Grok). Every point was
+     * read on 2026-12-18 in RMCD Service Tax Policy No. 9/2026 (Amendment No. 1) (English and Malay PDFs,
+     * 2 pages each, linked from the MySST Service Tax Policy page), in the withdrawn 16 December 2026
+     * Malay version, and on the MySST home page announcement list. The gazette P.U.(A) 232/2019 itself
+     * was not opened: Item 11, Group I is quoted from the policy text.
+     * `published` is a placeholder: set it to the real date when the Owner says "publish".
+     */
+    {
+      slug: "service-tax-policy-9-2026-amusement-theme-park-services",
+      topic: "sst",
+      status: "published",
+      published: "2026-12-31",
+      reviewed: "2026-12-31",
+      image: {
+        src: "assets/img/knowledge/sst-policy-9-2026-amusement-theme-park.jpg", width: 1080, height: 1440,
+        alt: {
+          en: "Infographic: Service Tax Policy No. 9/2026 (Amendment No. 1) dated 17 December 2026. From 1 December 2026, amusement park and theme park services provided by registered accommodation, food and beverage, or rental or leasing providers within their place of business are exempt from service tax, subject to conditions.",
+          zh: "图解：关税局 2026 年 12 月 17 日《服务税政策第 9/2026 号（第 1 号修订）》：2026 年 12 月 1 日起，住宿、餐饮或租赁服务的注册业者在其营业场所内提供的游乐园及主题公园服务，在符合条件下豁免服务税。"
+        }
+      },
+      title: {
+        en: "Amusement park and theme park services provided with accommodation, F&B or rental: exempt from service tax from 1 December 2026 (Service Tax Policy No. 9/2026, Amendment No. 1)",
+        zh: "游乐园与主题公园服务：与住宿、餐饮或租赁一起提供的，2026 年 12 月 1 日起免服务税（服务税政策第 9/2026 号第 1 号修订）"
+      },
+      summary: {
+        en: "From 1 December 2026, amusement park and theme park services provided by registered accommodation, food and beverage, or rental or leasing providers within their own place of business are exempt from service tax, subject to the conditions in the policy.",
+        zh: "2026 年 12 月 1 日起，住宿、餐饮或租赁服务的注册业者在自己营业场所内提供的游乐园及主题公园服务，在符合政策所列条件下豁免服务税。"
+      },
+      body: {
+        en: [
+          "The Royal Malaysian Customs Department issued Service Tax Policy No. 9/2026 (Amendment No. 1), dated 17 December 2026. The MySST website lists it under 17 December 2026. It withdraws, revokes and replaces Service Tax Policy No. 9/2026 dated 16 December 2026. Under paragraph 34(3)(a) and subsection 34(4) of the Service Tax Act 2018, the Minister of Finance exempts the payment, imposition and collection of service tax, with effect from 1 December 2026, for amusement park or theme park services provided together with other taxable services.",
+          { h: "What the policy lists" },
+          { list: [
+            "Item 1: the provision of amusement park services, including theme park services. The policy states that these are not subject to service tax pursuant to Item 11, Group I, First Schedule to the Service Tax (Amendment) Regulations 2019 [P.U.(A) 232/2019].",
+            "Item 2: amusement park services, including theme park services, provided by service providers registered under the First Schedule to the Service Tax Regulations 2018 for Group A (Accommodation), Group B (Food and Beverage) or Group K (Rental or Leasing)."
+          ] },
+          { h: "Conditions for Item 2" },
+          { list: [
+            "(a) The service provider is a registered person under Group A, B or K of the First Schedule to the Service Tax Regulations 2018.",
+            "(b) The service provider provides services under Group A, B or K and also provides amusement park or theme park services within its area or place of business.",
+            "(c) Any service tax collected shall be remitted to the Royal Malaysian Customs Department pursuant to Section 26 of the Service Tax Act 2018.",
+            "(d) No refund of service tax shall be granted to any person who has paid the said service tax.",
+            "(e) The service provider referred to in (b) shall maintain separate business accounts and employee records relating to theme park services from those relating to other services provided."
+          ] },
+          { h: "Points to note" },
+          { list: [
+            "The English version is headed \"Accommodation, food and beverage, or rental or leasing services provided together with amusement park or theme park services\". The Malay version is headed as amusement park or theme park services provided together with other taxable services. In both versions the exemption table lists amusement park services, including theme park services.",
+            "The policy states that if there is any discrepancy or inconsistency between the Bahasa Melayu and English versions, the Bahasa Melayu version prevails.",
+            "The policy states that it is subject to amendment should the relevant policy change."
+          ] },
+          "This is a summary for general information. It does not say whether a particular business or service qualifies; please read the policy itself."
+        ],
+        zh: [
+          "马来西亚皇家关税局发布《服务税政策第 9/2026 号（第 1 号修订）》，文件日期是 2026 年 12 月 17 日，MySST 网站的公告日期也是 2026 年 12 月 17 日。它撤销并取代 2026 年 12 月 16 日的《服务税政策第 9/2026 号》。财政部长依《2018 年服务税法》第 34(3)(a) 条和第 34(4) 条，自 2026 年 12 月 1 日起，豁免与其他应税服务一起提供的游乐园或主题公园服务的服务税（包括缴付、征收）。",
+          { h: "政策列出的两项" },
+          { list: [
+            "第 1 项：提供游乐园服务（包括主题公园服务）。政策写明，依《2019 年服务税（修订）条例》[P.U.(A) 232/2019] 第一附表 I 组第 11 项，这类服务不须缴服务税。",
+            "第 2 项：在《2018 年服务税条例》第一附表 A 组（住宿）、B 组（餐饮）或 K 组（租赁）下注册的服务提供者所提供的游乐园服务（包括主题公园服务）。"
+          ] },
+          { h: "第 2 项的条件" },
+          { list: [
+            "(a) 服务提供者是《2018 年服务税条例》第一附表 A 组、B 组或 K 组下的注册人士。",
+            "(b) 服务提供者提供 A 组、B 组或 K 组的服务，并且在其营业区域或营业场所内也提供游乐园或主题公园服务。",
+            "(c) 任何已收取的服务税，须依《2018 年服务税法》第 26 条缴交给马来西亚皇家关税局。",
+            "(d) 已缴付上述服务税的任何人，不获退还服务税。",
+            "(e) 条件 (b) 所指的服务提供者，须把与主题公园服务有关的商业账目和员工记录，与所提供的其他服务分开保存。"
+          ] },
+          { h: "要留意的地方" },
+          { list: [
+            "英文版的标题写的是「与游乐园或主题公园服务一起提供的住宿、餐饮或租赁服务」，马来文版的标题写的是「与其他应税服务一起提供的游乐园或主题公园服务」。两个版本的豁免表格列出的都是游乐园服务（包括主题公园服务）。",
+            "文件注明：马来文版本与英文版本如有出入，以马来文版本为准。",
+            "文件注明：政策如有改变，可再作修订。"
+          ] },
+          "本文只是一般资讯的摘要，不就个别企业或服务是否符合资格作出结论，请以政策原文为准。"
+        ]
+      },
+      sources: [
+        { label: { en: "Royal Malaysian Customs Department: Service Tax Policy No. 9/2026 (Amendment No. 1), 17 December 2026 (PDF, English)", zh: "马来西亚皇家关税局：服务税政策第 9/2026 号（第 1 号修订），2026 年 12 月 17 日（PDF，英文）" }, url: "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/Service%20Tax%20Policy/EN/STP92026Amendment1.pdf" },
+        { label: { en: "Royal Malaysian Customs Department: Dasar Cukai Perkhidmatan Bil. 9/2026 (Pindaan No. 1), 17 December 2026 (PDF, Malay; prevailing version)", zh: "马来西亚皇家关税局：服务税政策第 9/2026 号（第 1 号修订），2026 年 12 月 17 日（PDF，马来文，以此版本为准）" }, url: "https://pub-359af8e1f79c472292a7e44ec60f3027.r2.dev/Service%20Tax%20Policy/MS/DCP9-2026Pindaan1.pdf" },
+        { label: { en: "MySST: Service Tax Policy page", zh: "MySST：服务税政策页" }, url: "https://mysst.customs.gov.my/service-tax-policy/" },
+        { label: { en: "MySST: home page announcements (17 December 2026)", zh: "MySST：首页公告栏（2026 年 12 月 17 日）" }, url: "https://mysst.customs.gov.my/" }
+      ]
+    },
+    /*
      * DRAFT written 2026-12-13 by the scheduled intake review. Image from the Drive intake folder
      * (2026-12-11_sst-funeral-facility-construction-exemption-policy-8-2026.jpg, made with Grok). Every point
      * was read on 2026-12-13 in RMCD Service Tax Policy No. 8/2026 (English PDF, 4 pages, linked from the
@@ -614,19 +1234,25 @@ window.SBSES_KNOWLEDGE = {
      * DRAFT written 2026-11-30 by the scheduled intake review. Image from the Drive intake folder
      * (2026-11-28_perkeso-vacancy-notice.jpg, made with Grok). Read on 2026-11-30: Act A1796 (AGC PDF),
      * P.U.(B) 391/2026 (AGC gazette PDF) and the PERKESO media statement of 4 December 2025 (PDF).
-     * `published` is a placeholder: set it to the real date when the Owner says "publish".
+     * First published 2026-12-13.
+     * UPDATED 2026-12-31 (Owner said "publish"): PERKESO's FAQ on section 45F (PDF on myfuturejobs.gov.my, 45
+     * questions) and PERKESO's media statement of 12 December 2026 were read in full. Added who must report,
+     * which posts, when and how; replaced the "no guidance found" and "two-year moratorium" paragraphs. The
+     * exemptions are from the FAQ and the statement: no gazetted exemption order was found. Image replaced with
+     * the Drive intake image 2026-12-29_perkeso-45f-vacancy-reporting-faq-rev.jpg (old image kept in
+     * reference/perkeso-s45f-vacancy-notice-old-2026-12-31.jpg).
      */
     {
       slug: "perkeso-section-45f-vacancy-notice",
       topic: "payroll-statutory",
       status: "published",
       published: "2026-12-13",
-      reviewed: "2026-12-13",
+      reviewed: "2026-12-31",
       image: {
-        src: "assets/img/knowledge/perkeso-s45f-vacancy-notice.jpg", width: 1080, height: 1440,
+        src: "assets/img/knowledge/perkeso-s45f-vacancy-reporting-faq.jpg", width: 1080, height: 1440,
         alt: {
-          en: "Infographic: from 2 January 2027, section 45F requires every employer to notify PERKESO in writing before filling a job vacancy or new position, and again within seven days after it is filled.",
-          zh: "图解：2027 年 1 月 2 日起，第 45F 条规定每一位雇主在填补职位空缺或新职位之前须书面通知 PERKESO，填补后七天内再通知。"
+          en: "Infographic: from 2 January 2027, which job vacancies must be reported to PERKESO on MYFutureJobs. Manufacturing employers with 75 or more employees and other employers with 30 or more, posts in MASCO groups 1 to 4, and all hiring of foreign workers; report at least 14 working days before hiring.",
+          zh: "图解：2027 年 1 月 2 日起，哪些职缺要先在 MYFutureJobs 向 PERKESO 报告：制造业 75 人或以上、非制造业 30 人或以上的雇主，MASCO 第 1 至 4 类职位，以及所有聘请外籍员工的职缺；录用前至少 14 个工作日报告。"
         }
       },
       title: {
@@ -634,46 +1260,88 @@ window.SBSES_KNOWLEDGE = {
         zh: "2027 年 1 月 2 日起：雇主须书面通知 PERKESO 职位空缺与新职位（第 45F 条）"
       },
       summary: {
-        en: "A new duty under the amended Employment Insurance System Act: notify PERKESO in writing before hiring, and again within seven days after the post is filled.",
-        zh: "修订后的就业保险制度法令新增的义务：请人之前书面通知 PERKESO，职位填补后七天内再通知一次。"
+        en: "A new duty under the amended Employment Insurance System Act: notify PERKESO before hiring, and again after the post is filled. PERKESO's FAQ says it applies to manufacturing employers with 75 or more employees, other employers with 30 or more, and all hiring of foreign workers.",
+        zh: "修订后的就业保险制度法令新增的义务：请人之前通知 PERKESO，职位填补后再通知一次。PERKESO 的常见问答说明：适用于制造业 75 人或以上、其他行业 30 人或以上的雇主，以及所有聘请外籍员工的职缺。"
       },
       body: {
         en: [
           "The Employment Insurance System (Amendment) Act 2026 [Act A1796] was gazetted on 15 September 2026. Section 11 of the Amendment Act inserts a new section 45F into the Employment Insurance System Act 2017. Under P.U.(B) 391/2026, section 11 comes into operation on 2 January 2027; the rest of the Amendment Act came into operation on 1 October 2026.",
-          { h: "Two duties for every employer" },
+          { h: "What section 45F says" },
           { list: [
             "Before hiring someone to fill a job vacancy or new position, notify PERKESO in writing about the vacancy or position (section 45F(1)).",
             "After the vacancy or position is filled, notify PERKESO in writing within seven days (section 45F(3))."
           ] },
-          "Section 45F(1) applies to every employer; the section does not set out an exemption for small businesses. It requires notice in writing but does not name a form or platform.",
+          "Section 45F(1) is written for every employer; the section does not set out an exemption for small businesses, and it does not name a form or platform. The details below come from PERKESO's frequently asked questions (FAQ) on section 45F, published on the MYFutureJobs website in December 2026, and from PERKESO's media statement of 12 December 2026. They are PERKESO's explanation of how the duty is applied, not the wording of the Act. As at 31 December 2026 we did not find a gazetted order setting out these exemptions.",
+          { h: "Which employers and which posts (PERKESO's FAQ)" },
+          { list: [
+            "Employer size: manufacturing employers with 75 or more employees, and non-manufacturing employers with 30 or more. Smaller employers are exempted, whatever the post (Q8, Q9).",
+            "The headcount covers all employees under a contract of service, including local, foreign and contract workers (Q10).",
+            "Posts to report: MASCO groups 1 to 4 (managers, professionals, technicians and associate professionals, clerical support workers), where the post is permanent or a contract of more than 90 days (Q8).",
+            "MASCO groups 5 to 9 are generally not reportable, except posts that require a diploma, degree, DLKM Level 5, DKM Level 4, SKM Level 3 or an equivalent qualification (Q17).",
+            "Hiring foreign workers and expatriates: every vacancy must be reported, whatever the employer's size or the type of post (Q8, Q9)."
+          ] },
+          { h: "Not required to report (PERKESO's FAQ)" },
+          { list: [
+            "Domestic work in private households, contracts of not more than three months, and industrial training, apprenticeship and graduate trainee placements (Q8).",
+            "Promotion, internal transfer and secondment of existing employees (Q14, Q16). A permanent appointment after a gap of more than 30 days from the end of an earlier contract is reported as a new hire (Q14).",
+            "Public sector employers and statutory bodies are not required to report, but are encouraged to. Government-linked companies (GLCs and GLICs) must report if they meet the criteria (Q6, Q7)."
+          ] },
+          { h: "When and how to report" },
+          { list: [
+            "Report by advertising the vacancy on the MYFutureJobs portal, which the FAQ describes as the official channel for notifying PERKESO (Q18). It is free (Q27).",
+            "The FAQ says to report at least 14 working days before hiring (Q4). Urgent hiring is not exempt: the vacancy must still be reported before hiring, even if fewer than 14 working days are left (Q13).",
+            "If an outside candidate is hired, report before the offer letter is issued (Q15).",
+            "After the post is filled, update the filling status in the MYFutureJobs employer account (Q31). The Act says within seven days (section 45F(3)); the FAQ's wording is \"at least seven working days after\" the post is filled. Where the two differ, the Act is the law.",
+            "One advertisement can cover up to 999 vacancies for the same post at the same work location, and stays active for up to 30 days (Q22)."
+          ] },
           { h: "Penalty" },
-          "An employer who contravenes section 45F(1) commits an offence and, on conviction, is liable to a fine not exceeding RM1,000 for a first offence, RM3,000 for a second offence, and RM5,000 for a third or subsequent offence. These are maximums set by the court, not automatic charges. Section 45F(4) states a penalty only for subsection (1); the seven-day notice under subsection (3) is still a legal duty.",
-          { h: "How to notify" },
-          "PERKESO's media statement of 4 December 2025 says vacancy notification will be done fully online through the MYFutureJobs portal. That statement was issued while the amendment was still a bill. As at 30 November 2026 we did not find detailed procedures for section 45F on the PERKESO website. Employers should watch for PERKESO's announcements before 2 January 2027.",
+          "An employer who contravenes section 45F(1) commits an offence and, on conviction, is liable to a fine not exceeding RM1,000 for a first offence, RM3,000 for a second offence, and RM5,000 for a third or subsequent offence. These are maximums set by the court, not automatic charges. Section 45F(4) states a penalty only for subsection (1); the seven-day notice under subsection (3) is still a legal duty. The FAQ adds that the offence may be compounded under section 77(1) at not more than 50% of the maximum fine, and that each case is assessed on its facts (Q42, Q43).",
           { h: "Enforcement" },
-          "The same statement says section 45F would be enforced only after engagement sessions with employers, with an enforcement moratorium of up to two years that focuses on education and voluntary compliance rather than penalties. This was also said at the bill stage. A moratorium on enforcement does not change the commencement date: under P.U.(B) 391/2026, section 45F is law from 2 January 2027. Please check PERKESO's latest announcement for how the moratorium will work.",
-          "This is a summary. Please read the Act itself and PERKESO's official announcements."
+          "PERKESO's statement of 12 December 2026 says that in the early stage its focus is to guide employers through reminders, advice and a reasonable period to adjust, and that enforcement action will be a last resort for repeated or continuing cases. It does not state how long this stage lasts. An earlier statement of 4 December 2025, issued while the amendment was still a bill, spoke of an enforcement moratorium of up to two years; the December 2026 statement does not repeat that figure. Either way, under P.U.(B) 391/2026 section 45F is law from 2 January 2027.",
+          "This is a summary for general information. Please read the Act, PERKESO's FAQ and PERKESO's official announcements; the FAQ says further guidance will be published on the PERKESO website (Q5)."
         ],
         zh: [
           "《2026 年就业保险制度（修订）法令》[Akta A1796] 于 2026 年 9 月 15 日宪报。修订法令第 11 条在《2017 年就业保险制度法令》中新增第 45F 条。根据 P.U.(B) 391/2026，第 11 条自 2027 年 1 月 2 日起生效；修订法令的其他条文已于 2026 年 10 月 1 日生效。",
-          { h: "每一位雇主的两项义务" },
+          { h: "第 45F 条怎么写" },
           { list: [
             "雇人填补职位空缺或新职位之前，须书面通知 PERKESO（第 45F(1) 条）。",
             "空缺或新职位填补后，须在七天内书面通知 PERKESO（第 45F(3) 条）。"
           ] },
-          "第 45F(1) 条写的是「每一位雇主」，条文没有为中小企业另订豁免。条文只要求书面通知，没有写明表格或平台。",
+          "第 45F(1) 条写的是「每一位雇主」，条文没有为中小企业另订豁免，也没有写明表格或平台。下面的细节来自 PERKESO 2026 年 12 月放在 MYFutureJobs 网站的第 45F 条常见问答（FAQ），以及 PERKESO 2026 年 12 月 12 日的媒体声明。这些是 PERKESO 对怎样执行这项义务的说明，不是法令条文。截至 2026 年 12 月 31 日，我们没有找到列明这些豁免的宪报命令。",
+          { h: "哪些雇主、哪些职位要报（PERKESO 常见问答）" },
+          { list: [
+            "雇主规模：制造业雇主有 75 名或以上员工，非制造业雇主有 30 名或以上员工。人数不到的雇主获豁免，不论什么职位（第 8、9 题）。",
+            "人数的算法：所有与雇主有雇佣合约（contract of service）的员工，包括本地员工、外籍员工和合约员工（第 10 题）。",
+            "要报的职位：MASCO 第 1 至 4 类（经理、专业人员、技术员及助理专业人员、文书支援人员），而且是长期职位或超过 90 天的合约（第 8 题）。",
+            "MASCO 第 5 至 9 类一般不用报；但职位要求文凭、学位、DLKM 第 5 级、DKM 第 4 级、SKM 第 3 级或同等资格的，仍然要报（第 17 题）。",
+            "聘请外籍员工和外籍专才：所有职缺都要报，不论雇主规模和职位类别（第 8、9 题）。"
+          ] },
+          { h: "不用报的情况（PERKESO 常见问答）" },
+          { list: [
+            "私人住家的家务工作、不超过三个月的合约，以及工业实习、学徒和毕业生培训计划（第 8 题）。",
+            "现有员工升职、内部调动和借调（第 14、16 题）。但前一份合约结束后，相隔超过 30 天才转为长期聘用的，当作新聘用，要报（第 14 题）。",
+            "公共部门雇主和法定机构不强制要报，但鼓励照做。政府关联公司（GLC、GLIC）符合条件的仍然要报（第 6、7 题）。"
+          ] },
+          { h: "什么时候报、怎么报" },
+          { list: [
+            "在 MYFutureJobs 网站刊登职缺广告，常见问答说这就是通知 PERKESO 的正式渠道（第 18 题），不收费（第 27 题）。",
+            "常见问答写的是录用前至少 14 个工作日报告（第 4 题）。急聘也不豁免：就算剩下不到 14 个工作日，也须在录用前先报告（第 13 题）。",
+            "如果录用的是外部人选，须在发出录用信之前报告（第 15 题）。",
+            "职位填补后，在 MYFutureJobs 雇主账户更新填补状态（第 31 题）。法令写的是七天内（第 45F(3) 条）；常见问答的写法是职位填补后「至少七个工作日」。两者不一样的地方，以法令为准。",
+            "一则广告可以包括同一职位、同一工作地点最多 999 个空缺，最长刊登 30 天（第 22 题）。"
+          ] },
           { h: "罚则" },
-          "违反第 45F(1) 条，定罪后：第一次罚款不超过 RM1,000；第二次不超过 RM3,000；第三次或以后不超过 RM5,000。这是法院可判的最高罚款，不是自动罚款。第 45F(4) 条只为第 (1) 款订了罚则；第 (3) 款的七天通知仍是法定义务。",
-          { h: "怎样通知" },
-          "PERKESO 2025 年 12 月 4 日的媒体声明说，职位空缺的通知将完全通过 MYFutureJobs 平台在线进行。那份声明是在法案阶段发出的。截至 2026 年 11 月 30 日，我们没有在 PERKESO 网站找到第 45F 条的详细操作指引。雇主请在 2027 年 1 月 2 日前留意 PERKESO 的公告。",
+          "违反第 45F(1) 条，定罪后：第一次罚款不超过 RM1,000；第二次不超过 RM3,000；第三次或以后不超过 RM5,000。这是法院可判的最高罚款，不是自动罚款。第 45F(4) 条只为第 (1) 款订了罚则；第 (3) 款的七天通知仍是法定义务。常见问答补充：这项罪行可依第 77(1) 条以和解罚款（kompaun）处理，金额不超过最高罚款的 50%，每宗个案会按事实评估（第 42、43 题）。",
           { h: "执法安排" },
-          "同一份声明也说，第 45F 条要先与雇主进行说明交流之后才执法，并会有最长两年的执法宽限期（moratorium），期间以教育和自愿遵守为主，不以处罚为主。这同样是法案阶段的说法。执法宽限不改变生效日期：根据 P.U.(B) 391/2026，第 45F 条自 2027 年 1 月 2 日起就是法律。宽限期怎样实行，请以 PERKESO 最新公告为准。",
-          "本文只是摘要，请以法令原文和 PERKESO 正式公告为准。"
+          "PERKESO 2026 年 12 月 12 日的声明说，初期的重点是以提醒、咨询辅导和合理的调适时间来引导雇主，执法行动只作为最后手段，用在重复或持续不遵守的个案。声明没有写明这个阶段多长。较早一份 2025 年 12 月 4 日的声明（当时修订还在法案阶段）提过最长两年的执法宽限期；2026 年 12 月的声明没有再提这个数字。无论如何，根据 P.U.(B) 391/2026，第 45F 条自 2027 年 1 月 2 日起就是法律。",
+          "本文只是一般资讯的摘要，请以法令原文、PERKESO 常见问答和正式公告为准；常见问答也说，进一步的指引会放在 PERKESO 网站（第 5 题）。"
         ]
       },
       sources: [
         { label: { en: "AGC: Employment Insurance System (Amendment) Act 2026 [Act A1796] (PDF)", zh: "总检察署：《2026 年就业保险制度（修订）法令》[Akta A1796]（PDF）" }, url: "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3696918_BI/Act%20A1796%20-%20EMPLOYMENT%20INSURANCE%20SYSTEM%20%28AMENDMENT%29%20ACT%202026.pdf" },
         { label: { en: "AGC: P.U.(B) 391/2026, commencement dates (Federal Gazette PDF, 30 September 2026)", zh: "总检察署：P.U.(B) 391/2026 生效日期令（联邦宪报 PDF，2026 年 9 月 30 日）" }, url: "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3740538/PUB%20391_2026.pdf" },
+        { label: { en: "PERKESO / MYFutureJobs: FAQ on section 45F of Act 800, Soalan Lazim Seksyen 45F Akta 800 (PDF, in Malay)", zh: "PERKESO / MYFutureJobs：第 45F 条常见问答 Soalan Lazim Seksyen 45F Akta 800（PDF，马来文）" }, url: "https://myfuturejobs.gov.my/wp-content/uploads/2026/12/FAQ-SEKSYEN-45F-AKTA-800.pdf" },
+        { label: { en: "PERKESO media statement, 12 December 2026 (PDF, in Malay)", zh: "PERKESO 媒体声明，2026 年 12 月 12 日（PDF，马来文）" }, url: "https://www.perkeso.gov.my/images/kenyataan_media/2026/121226%20-%20PR%20Seksyen%2045F%20Final.pdf" },
         { label: { en: "PERKESO media statement, 4 December 2025 (PDF, in Malay)", zh: "PERKESO 媒体声明，2025 年 12 月 4 日（PDF，马来文）" }, url: "https://www.perkeso.gov.my/images/kenyataan_media/2025/041225%20-%20PR%20VER%20TKESK%20MORATORIUM%20AKTA%20800.pdf" }
       ]
     },
