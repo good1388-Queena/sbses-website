@@ -1241,27 +1241,21 @@ window.SBSES_KNOWLEDGE = {
      * exemptions are from the FAQ and the statement: no gazetted exemption order was found. Image replaced with
      * the Drive intake image 2026-12-29_perkeso-45f-vacancy-reporting-faq-rev.jpg (old image kept in
      * reference/perkeso-s45f-vacancy-notice-old-2026-12-31.jpg).
+     * UPDATED 2027-01-01 (Owner approved): verified P.U.(A) 446/2026, pp. 5–7. Retired the old FAQ-only image from display; original asset retained.
      */
     {
       slug: "perkeso-section-45f-vacancy-notice",
       topic: "payroll-statutory",
       status: "published",
       published: "2026-12-13",
-      reviewed: "2026-12-31",
-      image: {
-        src: "assets/img/knowledge/perkeso-s45f-vacancy-reporting-faq.jpg", width: 1080, height: 1440,
-        alt: {
-          en: "Infographic: from 2 January 2027, which job vacancies must be reported to PERKESO on MYFutureJobs. Manufacturing employers with 75 or more employees and other employers with 30 or more, posts in MASCO groups 1 to 4, and all hiring of foreign workers; report at least 14 working days before hiring.",
-          zh: "图解：2027 年 1 月 2 日起，哪些职缺要先在 MYFutureJobs 向 PERKESO 报告：制造业 75 人或以上、非制造业 30 人或以上的雇主，MASCO 第 1 至 4 类职位，以及所有聘请外籍员工的职缺；录用前至少 14 个工作日报告。"
-        }
-      },
+      reviewed: "2027-01-01",
       title: {
         en: "From 2 January 2027: employers must notify PERKESO of job vacancies and new positions (section 45F)",
         zh: "2027 年 1 月 2 日起：雇主须书面通知 PERKESO 职位空缺与新职位（第 45F 条）"
       },
       summary: {
-        en: "A new duty under the amended Employment Insurance System Act: notify PERKESO before hiring, and again after the post is filled. PERKESO's FAQ says it applies to manufacturing employers with 75 or more employees, other employers with 30 or more, and all hiring of foreign workers.",
-        zh: "修订后的就业保险制度法令新增的义务：请人之前通知 PERKESO，职位填补后再通知一次。PERKESO 的常见问答说明：适用于制造业 75 人或以上、其他行业 30 人或以上的雇主，以及所有聘请外籍员工的职缺。"
+        en: "Section 45F takes effect on 2 January 2027. The gazetted exemption order P.U.(A) 446/2026 exempts smaller employers and specified kinds of vacancies from pre-hire notification, but generally not foreign hires. PERKESO explains the reporting process through MYFutureJobs.",
+        zh: "第 45F 条自 2027 年 1 月 2 日生效。正式宪报 P.U.(A) 446/2026 豁免小型雇主及指定职位的聘用前通报义务，但一般不适用于聘请外籍员工。PERKESO 另有 MYFutureJobs 通报流程指引。"
       },
       body: {
         en: [
@@ -1271,20 +1265,20 @@ window.SBSES_KNOWLEDGE = {
             "Before hiring someone to fill a job vacancy or new position, notify PERKESO in writing about the vacancy or position (section 45F(1)).",
             "After the vacancy or position is filled, notify PERKESO in writing within seven days (section 45F(3))."
           ] },
-          "Section 45F(1) is written for every employer; the section does not set out an exemption for small businesses, and it does not name a form or platform. The details below come from PERKESO's frequently asked questions (FAQ) on section 45F, published on the MYFutureJobs website in December 2026, and from PERKESO's media statement of 12 December 2026. They are PERKESO's explanation of how the duty is applied, not the wording of the Act. As at 31 December 2026 we did not find a gazetted order setting out these exemptions.",
-          { h: "Which employers and which posts (PERKESO's FAQ)" },
+          "The Act sets out the general duty. The Employment Insurance System and Employment Services (Exemption) Order 2026 [P.U.(A) 446/2026], published on 29 December 2026 and effective from 2 January 2027, expressly exempts specified employers and vacancies from section 45F(1). The Order concerns the pre-hire duty, not an express exemption from subsection (3). PERKESO's December 2026 FAQ explains the process; it is guidance, not the text of the Order.",
+          { h: "Who is exempt under the gazetted Order" },
           { list: [
-            "Employer size: manufacturing employers with 75 or more employees, and non-manufacturing employers with 30 or more. Smaller employers are exempted, whatever the post (Q8, Q9).",
-            "The headcount covers all employees under a contract of service, including local, foreign and contract workers (Q10).",
-            "Posts to report: MASCO groups 1 to 4 (managers, professionals, technicians and associate professionals, clerical support workers), where the post is permanent or a contract of more than 90 days (Q8).",
-            "MASCO groups 5 to 9 are generally not reportable, except posts that require a diploma, degree, DLKM Level 5, DKM Level 4, SKM Level 3 or an equivalent qualification (Q17).",
-            "Hiring foreign workers and expatriates: every vacancy must be reported, whatever the employer's size or the type of post (Q8, Q9)."
+            "Manufacturing employers with fewer than 75 employees, and employers in other sectors with fewer than 30 employees (paragraph 2(1)(a)). Industry classification follows the latest official MSIC; the FAQ counts local, foreign and contract employees under a contract of service (Q10).",
+            "For employers meeting those thresholds, vacancies in MASCO major groups 5–9 are exempt under paragraph 2(1)(b).",
+            "Vacancies for domestic employees (as defined by paragraph 2(4)(a)), and short-term contracts of up to three months (paragraph 2(1)(c)–(d)).",
+            "Important: paragraph 2(3) overrides these exemptions when hiring a foreign employee. The Order's definition excludes specified permanent residents and other specified identity-card holders (paragraph 2(4)(b)); check the exact definition if relevant."
           ] },
-          { h: "Not required to report (PERKESO's FAQ)" },
+          { h: "PERKESO FAQ: practical guidance and points to check" },
           { list: [
-            "Domestic work in private households, contracts of not more than three months, and industrial training, apprenticeship and graduate trainee placements (Q8).",
-            "Promotion, internal transfer and secondment of existing employees (Q14, Q16). A permanent appointment after a gap of more than 30 days from the end of an earlier contract is reported as a new hire (Q14).",
-            "Public sector employers and statutory bodies are not required to report, but are encouraged to. Government-linked companies (GLCs and GLICs) must report if they meet the criteria (Q6, Q7)."
+            "The FAQ identifies MASCO groups 1–4 (managers, professionals, technicians and associate professionals, clerical support workers) and permanent or longer-term positions at employers meeting the headcount thresholds (Q8–10). The Order uses a three-month exemption, so do not treat three calendar months and 90 days as interchangeable.",
+            "FAQ Q17 describes reportable MASCO 5–9 jobs requiring certain diplomas, degrees or skills qualifications. Paragraph 2(1)(b) of the Order does not state that qualification exception. For such cases, check the official MASCO category, read the Order and confirm PERKESO's current implementation guidance before hiring.",
+            "The FAQ also describes industrial training, apprenticeships, graduate trainees, promotions, internal transfers and secondments (Q8, Q14, Q16). A permanent appointment after a gap of more than 30 days from an earlier contract is treated as a new hire (Q14).",
+            "Public sector employers and statutory bodies are not required to report according to the FAQ, but are encouraged to; government-linked companies (GLCs and GLICs) must report where applicable (Q6, Q7). These are FAQ guidance, separate from the Order's express categories."
           ] },
           { h: "When and how to report" },
           { list: [
@@ -1298,7 +1292,7 @@ window.SBSES_KNOWLEDGE = {
           "An employer who contravenes section 45F(1) commits an offence and, on conviction, is liable to a fine not exceeding RM1,000 for a first offence, RM3,000 for a second offence, and RM5,000 for a third or subsequent offence. These are maximums set by the court, not automatic charges. Section 45F(4) states a penalty only for subsection (1); the seven-day notice under subsection (3) is still a legal duty. The FAQ adds that the offence may be compounded under section 77(1) at not more than 50% of the maximum fine, and that each case is assessed on its facts (Q42, Q43).",
           { h: "Enforcement" },
           "PERKESO's statement of 12 December 2026 says that in the early stage its focus is to guide employers through reminders, advice and a reasonable period to adjust, and that enforcement action will be a last resort for repeated or continuing cases. It does not state how long this stage lasts. An earlier statement of 4 December 2025, issued while the amendment was still a bill, spoke of an enforcement moratorium of up to two years; the December 2026 statement does not repeat that figure. Either way, under P.U.(B) 391/2026 section 45F is law from 2 January 2027.",
-          "This is a summary for general information. Please read the Act, PERKESO's FAQ and PERKESO's official announcements; the FAQ says further guidance will be published on the PERKESO website (Q5)."
+          "This is a summary for general information. Please read the Act, the gazetted Order, PERKESO's FAQ and PERKESO's official announcements; the FAQ says further guidance will be published on the PERKESO website (Q5)."
         ],
         zh: [
           "《2026 年就业保险制度（修订）法令》[Akta A1796] 于 2026 年 9 月 15 日宪报。修订法令第 11 条在《2017 年就业保险制度法令》中新增第 45F 条。根据 P.U.(B) 391/2026，第 11 条自 2027 年 1 月 2 日起生效；修订法令的其他条文已于 2026 年 10 月 1 日生效。",
@@ -1307,20 +1301,20 @@ window.SBSES_KNOWLEDGE = {
             "雇人填补职位空缺或新职位之前，须书面通知 PERKESO（第 45F(1) 条）。",
             "空缺或新职位填补后，须在七天内书面通知 PERKESO（第 45F(3) 条）。"
           ] },
-          "第 45F(1) 条写的是「每一位雇主」，条文没有为中小企业另订豁免，也没有写明表格或平台。下面的细节来自 PERKESO 2026 年 12 月放在 MYFutureJobs 网站的第 45F 条常见问答（FAQ），以及 PERKESO 2026 年 12 月 12 日的媒体声明。这些是 PERKESO 对怎样执行这项义务的说明，不是法令条文。截至 2026 年 12 月 31 日，我们没有找到列明这些豁免的宪报命令。",
-          { h: "哪些雇主、哪些职位要报（PERKESO 常见问答）" },
+          "法令规定一般通报义务。2026 年 12 月 29 日刊登的《2026 年就业保险制度及就业服务（豁免）命令》[P.U.(A) 446/2026] 自 2027 年 1 月 2 日生效，明确豁免指定雇主和职位的第 45F(1) 条义务。该命令针对聘用前通报，并未明文豁免第 (3) 款的填补后通知。PERKESO 2026 年 12 月的常见问答（FAQ）是执行指引，不等同宪报原文。",
+          { h: "正式宪报：哪些情况豁免聘用前通报" },
           { list: [
-            "雇主规模：制造业雇主有 75 名或以上员工，非制造业雇主有 30 名或以上员工。人数不到的雇主获豁免，不论什么职位（第 8、9 题）。",
-            "人数的算法：所有与雇主有雇佣合约（contract of service）的员工，包括本地员工、外籍员工和合约员工（第 10 题）。",
-            "要报的职位：MASCO 第 1 至 4 类（经理、专业人员、技术员及助理专业人员、文书支援人员），而且是长期职位或超过 90 天的合约（第 8 题）。",
-            "MASCO 第 5 至 9 类一般不用报；但职位要求文凭、学位、DLKM 第 5 级、DKM 第 4 级、SKM 第 3 级或同等资格的，仍然要报（第 17 题）。",
-            "聘请外籍员工和外籍专才：所有职缺都要报，不论雇主规模和职位类别（第 8、9 题）。"
+            "制造业雇主少于 75 名员工、其他行业雇主少于 30 名员工（命令第 2(1)(a) 段）。行业依据最新官方 MSIC 分类；FAQ 第 10 题说明，人数包括所有有雇佣合约的本地、外籍及合约员工。",
+            "达到上述人数门槛的雇主，MASCO 第 5 至 9 大类职缺可获豁免（第 2(1)(b) 段）。",
+            "符合第 2(4)(a) 段定义的家庭佣工职位，以及不超过三个月的短期合约职位（第 2(1)(c) 至 (d) 段）。",
+            "重要：聘请外籍员工时，第 2(3) 段规定上述豁免不适用。命令另在第 2(4)(b) 段将指定永久居民及其他指定身份证持有人排除于该外籍员工定义之外；涉及这类情况须核对原文。"
           ] },
-          { h: "不用报的情况（PERKESO 常见问答）" },
+          { h: "PERKESO 常见问答：执行指引及须核对的情况" },
           { list: [
-            "私人住家的家务工作、不超过三个月的合约，以及工业实习、学徒和毕业生培训计划（第 8 题）。",
-            "现有员工升职、内部调动和借调（第 14、16 题）。但前一份合约结束后，相隔超过 30 天才转为长期聘用的，当作新聘用，要报（第 14 题）。",
-            "公共部门雇主和法定机构不强制要报，但鼓励照做。政府关联公司（GLC、GLIC）符合条件的仍然要报（第 6、7 题）。"
+            "FAQ 第 8 至 10 题列出达到人数门槛的雇主中，MASCO 第 1 至 4 类（经理、专业人员、技术员及助理专业人员、文书支援人员）的长期或较长合约职位。正式命令的短期合约豁免是三个月，不能直接把三个日历月等同 90 天。",
+            "FAQ 第 17 题指出，第 5 至 9 类职位若要求指定文凭、学位或技能证书等资格，仍须通报；但命令第 2(1)(b) 段并未列出该学历例外。这类情况应先核对官方 MASCO 类别、宪报原文，并向 PERKESO 确认最新执行口径。",
+            "FAQ 也说明工业实习、学徒、毕业生培训、现有员工升职、内部调动及借调的处理（第 8、14、16 题）。前一份合约结束后相隔超过 30 天才转为长期聘用，按新聘用处理（第 14 题）。",
+            "根据 FAQ，公共部门雇主及法定机构不强制通报，但鼓励照做；政府关联公司（GLC、GLIC）符合条件仍须通报（第 6、7 题）。这些是 FAQ 指引，不等同命令明文列出的豁免类别。"
           ] },
           { h: "什么时候报、怎么报" },
           { list: [
@@ -1334,10 +1328,11 @@ window.SBSES_KNOWLEDGE = {
           "违反第 45F(1) 条，定罪后：第一次罚款不超过 RM1,000；第二次不超过 RM3,000；第三次或以后不超过 RM5,000。这是法院可判的最高罚款，不是自动罚款。第 45F(4) 条只为第 (1) 款订了罚则；第 (3) 款的七天通知仍是法定义务。常见问答补充：这项罪行可依第 77(1) 条以和解罚款（kompaun）处理，金额不超过最高罚款的 50%，每宗个案会按事实评估（第 42、43 题）。",
           { h: "执法安排" },
           "PERKESO 2026 年 12 月 12 日的声明说，初期的重点是以提醒、咨询辅导和合理的调适时间来引导雇主，执法行动只作为最后手段，用在重复或持续不遵守的个案。声明没有写明这个阶段多长。较早一份 2025 年 12 月 4 日的声明（当时修订还在法案阶段）提过最长两年的执法宽限期；2026 年 12 月的声明没有再提这个数字。无论如何，根据 P.U.(B) 391/2026，第 45F 条自 2027 年 1 月 2 日起就是法律。",
-          "本文只是一般资讯的摘要，请以法令原文、PERKESO 常见问答和正式公告为准；常见问答也说，进一步的指引会放在 PERKESO 网站（第 5 题）。"
+          "本文只是一般资讯的摘要，请以法令原文、正式豁免命令、PERKESO 常见问答和正式公告为准；常见问答也说，进一步的指引会放在 PERKESO 网站（第 5 题）。"
         ]
       },
       sources: [
+        { label: { en: "AGC: P.U.(A) 446/2026, Employment Insurance System and Employment Services (Exemption) Order 2026 (Federal Gazette, 29 December 2026, pp. 5–7)", zh: "总检察署：P.U.(A) 446/2026 就业保险制度及就业服务（豁免）命令（2026 年 12 月 29 日联邦宪报，第 5–7 页）" }, url: "https://lom.agc.gov.my/act-view.php?a=dHlwZT1wdWEmbGFuZ3VhZ2U9Qkkmbm89UC5VLiAoQSkgNDQ2LzIwMjZ8NTc4YTM3MmYwODY4MWM1ZTcwZTE2MzY5NmM1ODE1MjJjZmExMGZiYTNiMjAwM2VmOWU0NWE2NWRmYzZiZWE4NQ%3D%3D" },
         { label: { en: "AGC: Employment Insurance System (Amendment) Act 2026 [Act A1796] (PDF)", zh: "总检察署：《2026 年就业保险制度（修订）法令》[Akta A1796]（PDF）" }, url: "https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/3696918_BI/Act%20A1796%20-%20EMPLOYMENT%20INSURANCE%20SYSTEM%20%28AMENDMENT%29%20ACT%202026.pdf" },
         { label: { en: "AGC: P.U.(B) 391/2026, commencement dates (Federal Gazette PDF, 30 September 2026)", zh: "总检察署：P.U.(B) 391/2026 生效日期令（联邦宪报 PDF，2026 年 9 月 30 日）" }, url: "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/3740538/PUB%20391_2026.pdf" },
         { label: { en: "PERKESO / MYFutureJobs: FAQ on section 45F of Act 800, Soalan Lazim Seksyen 45F Akta 800 (PDF, in Malay)", zh: "PERKESO / MYFutureJobs：第 45F 条常见问答 Soalan Lazim Seksyen 45F Akta 800（PDF，马来文）" }, url: "https://myfuturejobs.gov.my/wp-content/uploads/2026/12/FAQ-SEKSYEN-45F-AKTA-800.pdf" },
